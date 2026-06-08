@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyCharm files
+.idea/
+*.iml
+
+# Training datasets
+datasets/
+raw_datasets/
+
+# YOLO training outputs
+runs/
+outputs/
+outputs_yolo/
+
+# Downloaded pretrained model
+yolov8n-cls.pt
+
+# YOLO generated training visualizations
+models/**/*.png
+models/**/*.jpg
+models/**/args.yaml
+models/**/results.csv
+models/**/results.png
+models/**/weights/last.pt
+models/**/weights/*backup*.pt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

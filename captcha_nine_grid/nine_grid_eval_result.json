@@ -1,0 +1,549 @@
+{
+  "total": 100,
+  "correct": 96,
+  "wrong": 4,
+  "accuracy": 0.96,
+  "avg_confidence": 0.9185,
+  "error_cases": [
+    {
+      "image": "nine_grid_real_038.jpg",
+      "target_class": "cat",
+      "true_answer": [
+        1,
+        7,
+        8
+      ],
+      "pred_answer": [
+        1,
+        5,
+        8
+      ],
+      "confidence": 0.3775,
+      "message": "recognized target class by top-3: cat",
+      "cell_predictions": [
+        {
+          "cell_id": 1,
+          "class": "dog",
+          "confidence": 0.5673,
+          "probs": {
+            "automobile": 0.0001,
+            "bird": 0.0,
+            "cat": 0.4295,
+            "dog": 0.5673,
+            "horse": 0.0027,
+            "truck": 0.0004
+          }
+        },
+        {
+          "cell_id": 2,
+          "class": "dog",
+          "confidence": 0.9999,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 0.9999,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 3,
+          "class": "automobile",
+          "confidence": 0.6878,
+          "probs": {
+            "automobile": 0.6878,
+            "bird": 0.1133,
+            "cat": 0.0173,
+            "dog": 0.008,
+            "horse": 0.0405,
+            "truck": 0.1332
+          }
+        },
+        {
+          "cell_id": 4,
+          "class": "truck",
+          "confidence": 0.9995,
+          "probs": {
+            "automobile": 0.0004,
+            "bird": 0.0,
+            "cat": 0.0001,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.9995
+          }
+        },
+        {
+          "cell_id": 5,
+          "class": "horse",
+          "confidence": 0.9164,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.083,
+            "dog": 0.0006,
+            "horse": 0.9164,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 6,
+          "class": "bird",
+          "confidence": 0.9881,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.9881,
+            "cat": 0.0101,
+            "dog": 0.0011,
+            "horse": 0.0006,
+            "truck": 0.0001
+          }
+        },
+        {
+          "cell_id": 7,
+          "class": "dog",
+          "confidence": 0.9913,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0055,
+            "cat": 0.0022,
+            "dog": 0.9913,
+            "horse": 0.001,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 8,
+          "class": "cat",
+          "confidence": 0.6201,
+          "probs": {
+            "automobile": 0.0019,
+            "bird": 0.0276,
+            "cat": 0.6201,
+            "dog": 0.348,
+            "horse": 0.0017,
+            "truck": 0.0007
+          }
+        },
+        {
+          "cell_id": 9,
+          "class": "automobile",
+          "confidence": 0.9924,
+          "probs": {
+            "automobile": 0.9924,
+            "bird": 0.0001,
+            "cat": 0.0075,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "image": "nine_grid_real_046.jpg",
+      "target_class": "cat",
+      "true_answer": [
+        6,
+        7,
+        8
+      ],
+      "pred_answer": [
+        2,
+        6,
+        8
+      ],
+      "confidence": 0.9872,
+      "message": "recognized target class by top-3: cat",
+      "cell_predictions": [
+        {
+          "cell_id": 1,
+          "class": "automobile",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 1.0,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 2,
+          "class": "cat",
+          "confidence": 0.9616,
+          "probs": {
+            "automobile": 0.0003,
+            "bird": 0.0,
+            "cat": 0.9616,
+            "dog": 0.038,
+            "horse": 0.0,
+            "truck": 0.0001
+          }
+        },
+        {
+          "cell_id": 3,
+          "class": "bird",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 1.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 4,
+          "class": "bird",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 1.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 5,
+          "class": "truck",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 1.0
+          }
+        },
+        {
+          "cell_id": 6,
+          "class": "cat",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 1.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 7,
+          "class": "cat",
+          "confidence": 0.9554,
+          "probs": {
+            "automobile": 0.0003,
+            "bird": 0.0,
+            "cat": 0.9554,
+            "dog": 0.0402,
+            "horse": 0.004,
+            "truck": 0.0001
+          }
+        },
+        {
+          "cell_id": 8,
+          "class": "cat",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 1.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 9,
+          "class": "automobile",
+          "confidence": 0.8626,
+          "probs": {
+            "automobile": 0.8626,
+            "bird": 0.0064,
+            "cat": 0.0838,
+            "dog": 0.0059,
+            "horse": 0.0025,
+            "truck": 0.0387
+          }
+        }
+      ]
+    },
+    {
+      "image": "nine_grid_real_056.jpg",
+      "target_class": "cat",
+      "true_answer": [
+        1,
+        8,
+        9
+      ],
+      "pred_answer": [
+        5,
+        8,
+        9
+      ],
+      "confidence": 0.9377,
+      "message": "recognized target class by top-3: cat",
+      "cell_predictions": [
+        {
+          "cell_id": 1,
+          "class": "dog",
+          "confidence": 0.4227,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.295,
+            "cat": 0.2344,
+            "dog": 0.4227,
+            "horse": 0.0365,
+            "truck": 0.0114
+          }
+        },
+        {
+          "cell_id": 2,
+          "class": "bird",
+          "confidence": 0.9998,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.9998,
+            "cat": 0.0,
+            "dog": 0.0002,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 3,
+          "class": "automobile",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 1.0,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 4,
+          "class": "dog",
+          "confidence": 0.9999,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.0001,
+            "dog": 0.9999,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 5,
+          "class": "cat",
+          "confidence": 0.8153,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0706,
+            "cat": 0.8153,
+            "dog": 0.0551,
+            "horse": 0.059,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 6,
+          "class": "truck",
+          "confidence": 0.9083,
+          "probs": {
+            "automobile": 0.089,
+            "bird": 0.0,
+            "cat": 0.0002,
+            "dog": 0.0,
+            "horse": 0.0025,
+            "truck": 0.9083
+          }
+        },
+        {
+          "cell_id": 7,
+          "class": "bird",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 1.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 8,
+          "class": "cat",
+          "confidence": 0.9999,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.9999,
+            "dog": 0.0001,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 9,
+          "class": "cat",
+          "confidence": 0.9979,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.9979,
+            "dog": 0.0021,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "image": "nine_grid_real_085.jpg",
+      "target_class": "dog",
+      "true_answer": [
+        1,
+        4,
+        6
+      ],
+      "pred_answer": [
+        1,
+        3,
+        6
+      ],
+      "confidence": 0.699,
+      "message": "recognized target class by top-3: dog",
+      "cell_predictions": [
+        {
+          "cell_id": 1,
+          "class": "dog",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 1.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 2,
+          "class": "cat",
+          "confidence": 0.9509,
+          "probs": {
+            "automobile": 0.0002,
+            "bird": 0.0483,
+            "cat": 0.9509,
+            "dog": 0.0006,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 3,
+          "class": "horse",
+          "confidence": 0.8827,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 0.0093,
+            "dog": 0.108,
+            "horse": 0.8827,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 4,
+          "class": "cat",
+          "confidence": 0.9818,
+          "probs": {
+            "automobile": 0.0096,
+            "bird": 0.0002,
+            "cat": 0.9818,
+            "dog": 0.0083,
+            "horse": 0.0,
+            "truck": 0.0001
+          }
+        },
+        {
+          "cell_id": 5,
+          "class": "automobile",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 1.0,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 6,
+          "class": "dog",
+          "confidence": 0.9889,
+          "probs": {
+            "automobile": 0.0001,
+            "bird": 0.0028,
+            "cat": 0.0082,
+            "dog": 0.9889,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 7,
+          "class": "bird",
+          "confidence": 0.9999,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.9999,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0001
+          }
+        },
+        {
+          "cell_id": 8,
+          "class": "cat",
+          "confidence": 1.0,
+          "probs": {
+            "automobile": 0.0,
+            "bird": 0.0,
+            "cat": 1.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        },
+        {
+          "cell_id": 9,
+          "class": "automobile",
+          "confidence": 0.9999,
+          "probs": {
+            "automobile": 0.9999,
+            "bird": 0.0,
+            "cat": 0.0,
+            "dog": 0.0,
+            "horse": 0.0,
+            "truck": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4702 @@
+[
+  {
+    "image": "nine_grid_real_001.jpg",
+    "target_class": "horse",
+    "answer": [
+      1,
+      2,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_002.jpg",
+    "target_class": "dog",
+    "answer": [
+      2,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_003.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_004.jpg",
+    "target_class": "cat",
+    "answer": [
+      2,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_005.jpg",
+    "target_class": "horse",
+    "answer": [
+      3,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_006.jpg",
+    "target_class": "automobile",
+    "answer": [
+      4,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_007.jpg",
+    "target_class": "cat",
+    "answer": [
+      2,
+      3,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_008.jpg",
+    "target_class": "bird",
+    "answer": [
+      1,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_009.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      3,
+      5
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_010.jpg",
+    "target_class": "bird",
+    "answer": [
+      3,
+      6,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_011.jpg",
+    "target_class": "truck",
+    "answer": [
+      2,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_012.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_013.jpg",
+    "target_class": "truck",
+    "answer": [
+      1,
+      6,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_014.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      2,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_015.jpg",
+    "target_class": "automobile",
+    "answer": [
+      4,
+      5,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_016.jpg",
+    "target_class": "bird",
+    "answer": [
+      1,
+      3,
+      5
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_017.jpg",
+    "target_class": "bird",
+    "answer": [
+      2,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_018.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      3,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_019.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      2,
+      5
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_020.jpg",
+    "target_class": "truck",
+    "answer": [
+      1,
+      5,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_021.jpg",
+    "target_class": "automobile",
+    "answer": [
+      3,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_022.jpg",
+    "target_class": "bird",
+    "answer": [
+      3,
+      4,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_023.jpg",
+    "target_class": "truck",
+    "answer": [
+      4,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_024.jpg",
+    "target_class": "horse",
+    "answer": [
+      6,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_025.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      4,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_026.jpg",
+    "target_class": "horse",
+    "answer": [
+      5,
+      6,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_027.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      3,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_028.jpg",
+    "target_class": "horse",
+    "answer": [
+      2,
+      3,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_029.jpg",
+    "target_class": "truck",
+    "answer": [
+      4,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_030.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_031.jpg",
+    "target_class": "horse",
+    "answer": [
+      5,
+      6,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_032.jpg",
+    "target_class": "dog",
+    "answer": [
+      2,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_033.jpg",
+    "target_class": "automobile",
+    "answer": [
+      5,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_034.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_035.jpg",
+    "target_class": "truck",
+    "answer": [
+      3,
+      5,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_036.jpg",
+    "target_class": "cat",
+    "answer": [
+      2,
+      3,
+      4
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_037.jpg",
+    "target_class": "automobile",
+    "answer": [
+      6,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_038.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_039.jpg",
+    "target_class": "horse",
+    "answer": [
+      5,
+      6,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_040.jpg",
+    "target_class": "automobile",
+    "answer": [
+      5,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_041.jpg",
+    "target_class": "automobile",
+    "answer": [
+      4,
+      6,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_042.jpg",
+    "target_class": "dog",
+    "answer": [
+      2,
+      6,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_043.jpg",
+    "target_class": "horse",
+    "answer": [
+      3,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_044.jpg",
+    "target_class": "truck",
+    "answer": [
+      2,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_045.jpg",
+    "target_class": "bird",
+    "answer": [
+      4,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_046.jpg",
+    "target_class": "cat",
+    "answer": [
+      6,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_047.jpg",
+    "target_class": "horse",
+    "answer": [
+      1,
+      4,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_048.jpg",
+    "target_class": "horse",
+    "answer": [
+      3,
+      5,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_049.jpg",
+    "target_class": "bird",
+    "answer": [
+      1,
+      5,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_050.jpg",
+    "target_class": "automobile",
+    "answer": [
+      2,
+      3,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_051.jpg",
+    "target_class": "cat",
+    "answer": [
+      4,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_052.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      4,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_053.jpg",
+    "target_class": "truck",
+    "answer": [
+      4,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_054.jpg",
+    "target_class": "cat",
+    "answer": [
+      5,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_055.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      3,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_056.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_057.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      5,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_058.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_059.jpg",
+    "target_class": "bird",
+    "answer": [
+      3,
+      4,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_060.jpg",
+    "target_class": "horse",
+    "answer": [
+      5,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_061.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_062.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      3,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_063.jpg",
+    "target_class": "automobile",
+    "answer": [
+      2,
+      4,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_064.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      6,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_065.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      3,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_066.jpg",
+    "target_class": "horse",
+    "answer": [
+      3,
+      6,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_067.jpg",
+    "target_class": "horse",
+    "answer": [
+      1,
+      4,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_068.jpg",
+    "target_class": "bird",
+    "answer": [
+      4,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_069.jpg",
+    "target_class": "cat",
+    "answer": [
+      4,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_070.jpg",
+    "target_class": "truck",
+    "answer": [
+      4,
+      5,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_071.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      3,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_072.jpg",
+    "target_class": "bird",
+    "answer": [
+      4,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_073.jpg",
+    "target_class": "truck",
+    "answer": [
+      2,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_074.jpg",
+    "target_class": "horse",
+    "answer": [
+      1,
+      3,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_075.jpg",
+    "target_class": "automobile",
+    "answer": [
+      4,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_076.jpg",
+    "target_class": "dog",
+    "answer": [
+      2,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_077.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "bird"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_078.jpg",
+    "target_class": "automobile",
+    "answer": [
+      1,
+      5,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_079.jpg",
+    "target_class": "truck",
+    "answer": [
+      4,
+      5,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_080.jpg",
+    "target_class": "horse",
+    "answer": [
+      1,
+      5,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_081.jpg",
+    "target_class": "automobile",
+    "answer": [
+      3,
+      4,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_082.jpg",
+    "target_class": "horse",
+    "answer": [
+      2,
+      3,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "truck"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_083.jpg",
+    "target_class": "bird",
+    "answer": [
+      1,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "horse"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_084.jpg",
+    "target_class": "bird",
+    "answer": [
+      1,
+      4,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_085.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      4,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_086.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      7,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_087.jpg",
+    "target_class": "automobile",
+    "answer": [
+      2,
+      3,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 7,
+        "class": "dog"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_088.jpg",
+    "target_class": "cat",
+    "answer": [
+      1,
+      6,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_089.jpg",
+    "target_class": "automobile",
+    "answer": [
+      4,
+      5,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "cat"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_090.jpg",
+    "target_class": "bird",
+    "answer": [
+      1,
+      3,
+      5
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "horse"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "cat"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_091.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      6,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "cat"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "bird"
+      },
+      {
+        "cell_id": 5,
+        "class": "bird"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "dog"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_092.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      3,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 5,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "cat"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_093.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      4,
+      5
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "truck"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "bird"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_094.jpg",
+    "target_class": "dog",
+    "answer": [
+      3,
+      4,
+      5
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "dog"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "truck"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_095.jpg",
+    "target_class": "truck",
+    "answer": [
+      1,
+      6,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "truck"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "bird"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "truck"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_096.jpg",
+    "target_class": "dog",
+    "answer": [
+      1,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "bird"
+      },
+      {
+        "cell_id": 3,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_097.jpg",
+    "target_class": "automobile",
+    "answer": [
+      7,
+      8,
+      9
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "horse"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "dog"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 8,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 9,
+        "class": "automobile"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_098.jpg",
+    "target_class": "truck",
+    "answer": [
+      3,
+      7,
+      8
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "bird"
+      },
+      {
+        "cell_id": 2,
+        "class": "dog"
+      },
+      {
+        "cell_id": 3,
+        "class": "truck"
+      },
+      {
+        "cell_id": 4,
+        "class": "cat"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "dog"
+      },
+      {
+        "cell_id": 7,
+        "class": "truck"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "horse"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_099.jpg",
+    "target_class": "cat",
+    "answer": [
+      3,
+      5,
+      6
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "horse"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "dog"
+      },
+      {
+        "cell_id": 5,
+        "class": "cat"
+      },
+      {
+        "cell_id": 6,
+        "class": "cat"
+      },
+      {
+        "cell_id": 7,
+        "class": "bird"
+      },
+      {
+        "cell_id": 8,
+        "class": "horse"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  },
+  {
+    "image": "nine_grid_real_100.jpg",
+    "target_class": "horse",
+    "answer": [
+      5,
+      6,
+      7
+    ],
+    "cell_classes": [
+      {
+        "cell_id": 1,
+        "class": "dog"
+      },
+      {
+        "cell_id": 2,
+        "class": "automobile"
+      },
+      {
+        "cell_id": 3,
+        "class": "cat"
+      },
+      {
+        "cell_id": 4,
+        "class": "truck"
+      },
+      {
+        "cell_id": 5,
+        "class": "horse"
+      },
+      {
+        "cell_id": 6,
+        "class": "horse"
+      },
+      {
+        "cell_id": 7,
+        "class": "horse"
+      },
+      {
+        "cell_id": 8,
+        "class": "truck"
+      },
+      {
+        "cell_id": 9,
+        "class": "bird"
+      }
+    ]
+  }
+]

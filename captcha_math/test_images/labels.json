@@ -1,0 +1,3633 @@
+[
+  {
+    "image": "math_001.jpg",
+    "expression": "80+14",
+    "display_expression": "80+14",
+    "answer": 94,
+    "tokens": [
+      "8",
+      "0",
+      "+",
+      "1",
+      "4"
+    ]
+  },
+  {
+    "image": "math_002.jpg",
+    "expression": "4x8",
+    "display_expression": "4x8",
+    "answer": 32,
+    "tokens": [
+      "4",
+      "x",
+      "8"
+    ]
+  },
+  {
+    "image": "math_003.jpg",
+    "expression": "9x1",
+    "display_expression": "9x1",
+    "answer": 9,
+    "tokens": [
+      "9",
+      "x",
+      "1"
+    ]
+  },
+  {
+    "image": "math_004.jpg",
+    "expression": "57-17",
+    "display_expression": "57-17",
+    "answer": 40,
+    "tokens": [
+      "5",
+      "7",
+      "-",
+      "1",
+      "7"
+    ]
+  },
+  {
+    "image": "math_005.jpg",
+    "expression": "85-70",
+    "display_expression": "85-70",
+    "answer": 15,
+    "tokens": [
+      "8",
+      "5",
+      "-",
+      "7",
+      "0"
+    ]
+  },
+  {
+    "image": "math_006.jpg",
+    "expression": "8-5",
+    "display_expression": "八-五",
+    "answer": 3,
+    "tokens": [
+      "八",
+      "-",
+      "五"
+    ]
+  },
+  {
+    "image": "math_007.jpg",
+    "expression": "68-38",
+    "display_expression": "68-38",
+    "answer": 30,
+    "tokens": [
+      "6",
+      "8",
+      "-",
+      "3",
+      "8"
+    ]
+  },
+  {
+    "image": "math_008.jpg",
+    "expression": "69-23",
+    "display_expression": "69-23",
+    "answer": 46,
+    "tokens": [
+      "6",
+      "9",
+      "-",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "image": "math_009.jpg",
+    "expression": "3x1",
+    "display_expression": "三x一",
+    "answer": 3,
+    "tokens": [
+      "三",
+      "x",
+      "一"
+    ]
+  },
+  {
+    "image": "math_010.jpg",
+    "expression": "8x9",
+    "display_expression": "8x9",
+    "answer": 72,
+    "tokens": [
+      "8",
+      "x",
+      "9"
+    ]
+  },
+  {
+    "image": "math_011.jpg",
+    "expression": "10x8",
+    "display_expression": "10x8",
+    "answer": 80,
+    "tokens": [
+      "1",
+      "0",
+      "x",
+      "8"
+    ]
+  },
+  {
+    "image": "math_012.jpg",
+    "expression": "9-4",
+    "display_expression": "九-四",
+    "answer": 5,
+    "tokens": [
+      "九",
+      "-",
+      "四"
+    ]
+  },
+  {
+    "image": "math_013.jpg",
+    "expression": "77-24",
+    "display_expression": "77-24",
+    "answer": 53,
+    "tokens": [
+      "7",
+      "7",
+      "-",
+      "2",
+      "4"
+    ]
+  },
+  {
+    "image": "math_014.jpg",
+    "expression": "3x0",
+    "display_expression": "三x零",
+    "answer": 0,
+    "tokens": [
+      "三",
+      "x",
+      "零"
+    ]
+  },
+  {
+    "image": "math_015.jpg",
+    "expression": "82-16",
+    "display_expression": "82-16",
+    "answer": 66,
+    "tokens": [
+      "8",
+      "2",
+      "-",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_016.jpg",
+    "expression": "73+51",
+    "display_expression": "73+51",
+    "answer": 124,
+    "tokens": [
+      "7",
+      "3",
+      "+",
+      "5",
+      "1"
+    ]
+  },
+  {
+    "image": "math_017.jpg",
+    "expression": "37-11",
+    "display_expression": "37-11",
+    "answer": 26,
+    "tokens": [
+      "3",
+      "7",
+      "-",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_018.jpg",
+    "expression": "4-3",
+    "display_expression": "四-三",
+    "answer": 1,
+    "tokens": [
+      "四",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_019.jpg",
+    "expression": "95+47",
+    "display_expression": "95+47",
+    "answer": 142,
+    "tokens": [
+      "9",
+      "5",
+      "+",
+      "4",
+      "7"
+    ]
+  },
+  {
+    "image": "math_020.jpg",
+    "expression": "8-2",
+    "display_expression": "8-2",
+    "answer": 6,
+    "tokens": [
+      "8",
+      "-",
+      "2"
+    ]
+  },
+  {
+    "image": "math_021.jpg",
+    "expression": "93-33",
+    "display_expression": "93-33",
+    "answer": 60,
+    "tokens": [
+      "9",
+      "3",
+      "-",
+      "3",
+      "3"
+    ]
+  },
+  {
+    "image": "math_022.jpg",
+    "expression": "0x2",
+    "display_expression": "零x二",
+    "answer": 0,
+    "tokens": [
+      "零",
+      "x",
+      "二"
+    ]
+  },
+  {
+    "image": "math_023.jpg",
+    "expression": "83+40",
+    "display_expression": "83+40",
+    "answer": 123,
+    "tokens": [
+      "8",
+      "3",
+      "+",
+      "4",
+      "0"
+    ]
+  },
+  {
+    "image": "math_024.jpg",
+    "expression": "73-39",
+    "display_expression": "73-39",
+    "answer": 34,
+    "tokens": [
+      "7",
+      "3",
+      "-",
+      "3",
+      "9"
+    ]
+  },
+  {
+    "image": "math_025.jpg",
+    "expression": "9x13",
+    "display_expression": "9x13",
+    "answer": 117,
+    "tokens": [
+      "9",
+      "x",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_026.jpg",
+    "expression": "1x16",
+    "display_expression": "1x16",
+    "answer": 16,
+    "tokens": [
+      "1",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_027.jpg",
+    "expression": "1x1",
+    "display_expression": "一x一",
+    "answer": 1,
+    "tokens": [
+      "一",
+      "x",
+      "一"
+    ]
+  },
+  {
+    "image": "math_028.jpg",
+    "expression": "4+7",
+    "display_expression": "四+七",
+    "answer": 11,
+    "tokens": [
+      "四",
+      "+",
+      "七"
+    ]
+  },
+  {
+    "image": "math_029.jpg",
+    "expression": "86-60",
+    "display_expression": "86-60",
+    "answer": 26,
+    "tokens": [
+      "8",
+      "6",
+      "-",
+      "6",
+      "0"
+    ]
+  },
+  {
+    "image": "math_030.jpg",
+    "expression": "30+66",
+    "display_expression": "30+66",
+    "answer": 96,
+    "tokens": [
+      "3",
+      "0",
+      "+",
+      "6",
+      "6"
+    ]
+  },
+  {
+    "image": "math_031.jpg",
+    "expression": "60+94",
+    "display_expression": "60+94",
+    "answer": 154,
+    "tokens": [
+      "6",
+      "0",
+      "+",
+      "9",
+      "4"
+    ]
+  },
+  {
+    "image": "math_032.jpg",
+    "expression": "8-4",
+    "display_expression": "八-四",
+    "answer": 4,
+    "tokens": [
+      "八",
+      "-",
+      "四"
+    ]
+  },
+  {
+    "image": "math_033.jpg",
+    "expression": "68-16",
+    "display_expression": "68-16",
+    "answer": 52,
+    "tokens": [
+      "6",
+      "8",
+      "-",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_034.jpg",
+    "expression": "35-26",
+    "display_expression": "35-26",
+    "answer": 9,
+    "tokens": [
+      "3",
+      "5",
+      "-",
+      "2",
+      "6"
+    ]
+  },
+  {
+    "image": "math_035.jpg",
+    "expression": "48+71",
+    "display_expression": "48+71",
+    "answer": 119,
+    "tokens": [
+      "4",
+      "8",
+      "+",
+      "7",
+      "1"
+    ]
+  },
+  {
+    "image": "math_036.jpg",
+    "expression": "96-22",
+    "display_expression": "96-22",
+    "answer": 74,
+    "tokens": [
+      "9",
+      "6",
+      "-",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "image": "math_037.jpg",
+    "expression": "6x8",
+    "display_expression": "六x八",
+    "answer": 48,
+    "tokens": [
+      "六",
+      "x",
+      "八"
+    ]
+  },
+  {
+    "image": "math_038.jpg",
+    "expression": "9x1",
+    "display_expression": "9x1",
+    "answer": 9,
+    "tokens": [
+      "9",
+      "x",
+      "1"
+    ]
+  },
+  {
+    "image": "math_039.jpg",
+    "expression": "29+82",
+    "display_expression": "29+82",
+    "answer": 111,
+    "tokens": [
+      "2",
+      "9",
+      "+",
+      "8",
+      "2"
+    ]
+  },
+  {
+    "image": "math_040.jpg",
+    "expression": "78-52",
+    "display_expression": "78-52",
+    "answer": 26,
+    "tokens": [
+      "7",
+      "8",
+      "-",
+      "5",
+      "2"
+    ]
+  },
+  {
+    "image": "math_041.jpg",
+    "expression": "57-18",
+    "display_expression": "57-18",
+    "answer": 39,
+    "tokens": [
+      "5",
+      "7",
+      "-",
+      "1",
+      "8"
+    ]
+  },
+  {
+    "image": "math_042.jpg",
+    "expression": "7x0",
+    "display_expression": "七x零",
+    "answer": 0,
+    "tokens": [
+      "七",
+      "x",
+      "零"
+    ]
+  },
+  {
+    "image": "math_043.jpg",
+    "expression": "7x0",
+    "display_expression": "七x零",
+    "answer": 0,
+    "tokens": [
+      "七",
+      "x",
+      "零"
+    ]
+  },
+  {
+    "image": "math_044.jpg",
+    "expression": "76-8",
+    "display_expression": "76-8",
+    "answer": 68,
+    "tokens": [
+      "7",
+      "6",
+      "-",
+      "8"
+    ]
+  },
+  {
+    "image": "math_045.jpg",
+    "expression": "2+4",
+    "display_expression": "二+四",
+    "answer": 6,
+    "tokens": [
+      "二",
+      "+",
+      "四"
+    ]
+  },
+  {
+    "image": "math_046.jpg",
+    "expression": "53+44",
+    "display_expression": "53+44",
+    "answer": 97,
+    "tokens": [
+      "5",
+      "3",
+      "+",
+      "4",
+      "4"
+    ]
+  },
+  {
+    "image": "math_047.jpg",
+    "expression": "12x6",
+    "display_expression": "12x6",
+    "answer": 72,
+    "tokens": [
+      "1",
+      "2",
+      "x",
+      "6"
+    ]
+  },
+  {
+    "image": "math_048.jpg",
+    "expression": "6x14",
+    "display_expression": "6x14",
+    "answer": 84,
+    "tokens": [
+      "6",
+      "x",
+      "1",
+      "4"
+    ]
+  },
+  {
+    "image": "math_049.jpg",
+    "expression": "3-3",
+    "display_expression": "三-三",
+    "answer": 0,
+    "tokens": [
+      "三",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_050.jpg",
+    "expression": "73+70",
+    "display_expression": "73+70",
+    "answer": 143,
+    "tokens": [
+      "7",
+      "3",
+      "+",
+      "7",
+      "0"
+    ]
+  },
+  {
+    "image": "math_051.jpg",
+    "expression": "7-4",
+    "display_expression": "七-四",
+    "answer": 3,
+    "tokens": [
+      "七",
+      "-",
+      "四"
+    ]
+  },
+  {
+    "image": "math_052.jpg",
+    "expression": "38+66",
+    "display_expression": "38+66",
+    "answer": 104,
+    "tokens": [
+      "3",
+      "8",
+      "+",
+      "6",
+      "6"
+    ]
+  },
+  {
+    "image": "math_053.jpg",
+    "expression": "23+11",
+    "display_expression": "23+11",
+    "answer": 34,
+    "tokens": [
+      "2",
+      "3",
+      "+",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_054.jpg",
+    "expression": "0x6",
+    "display_expression": "零x六",
+    "answer": 0,
+    "tokens": [
+      "零",
+      "x",
+      "六"
+    ]
+  },
+  {
+    "image": "math_055.jpg",
+    "expression": "39+41",
+    "display_expression": "39+41",
+    "answer": 80,
+    "tokens": [
+      "3",
+      "9",
+      "+",
+      "4",
+      "1"
+    ]
+  },
+  {
+    "image": "math_056.jpg",
+    "expression": "48-32",
+    "display_expression": "48-32",
+    "answer": 16,
+    "tokens": [
+      "4",
+      "8",
+      "-",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "image": "math_057.jpg",
+    "expression": "60+84",
+    "display_expression": "60+84",
+    "answer": 144,
+    "tokens": [
+      "6",
+      "0",
+      "+",
+      "8",
+      "4"
+    ]
+  },
+  {
+    "image": "math_058.jpg",
+    "expression": "7x17",
+    "display_expression": "7x17",
+    "answer": 119,
+    "tokens": [
+      "7",
+      "x",
+      "1",
+      "7"
+    ]
+  },
+  {
+    "image": "math_059.jpg",
+    "expression": "19x9",
+    "display_expression": "19x9",
+    "answer": 171,
+    "tokens": [
+      "1",
+      "9",
+      "x",
+      "9"
+    ]
+  },
+  {
+    "image": "math_060.jpg",
+    "expression": "88+23",
+    "display_expression": "88+23",
+    "answer": 111,
+    "tokens": [
+      "8",
+      "8",
+      "+",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "image": "math_061.jpg",
+    "expression": "81-41",
+    "display_expression": "81-41",
+    "answer": 40,
+    "tokens": [
+      "8",
+      "1",
+      "-",
+      "4",
+      "1"
+    ]
+  },
+  {
+    "image": "math_062.jpg",
+    "expression": "72-68",
+    "display_expression": "72-68",
+    "answer": 4,
+    "tokens": [
+      "7",
+      "2",
+      "-",
+      "6",
+      "8"
+    ]
+  },
+  {
+    "image": "math_063.jpg",
+    "expression": "5x8",
+    "display_expression": "五x八",
+    "answer": 40,
+    "tokens": [
+      "五",
+      "x",
+      "八"
+    ]
+  },
+  {
+    "image": "math_064.jpg",
+    "expression": "58-39",
+    "display_expression": "58-39",
+    "answer": 19,
+    "tokens": [
+      "5",
+      "8",
+      "-",
+      "3",
+      "9"
+    ]
+  },
+  {
+    "image": "math_065.jpg",
+    "expression": "21-1",
+    "display_expression": "21-1",
+    "answer": 20,
+    "tokens": [
+      "2",
+      "1",
+      "-",
+      "1"
+    ]
+  },
+  {
+    "image": "math_066.jpg",
+    "expression": "6x6",
+    "display_expression": "6x6",
+    "answer": 36,
+    "tokens": [
+      "6",
+      "x",
+      "6"
+    ]
+  },
+  {
+    "image": "math_067.jpg",
+    "expression": "8x0",
+    "display_expression": "八x零",
+    "answer": 0,
+    "tokens": [
+      "八",
+      "x",
+      "零"
+    ]
+  },
+  {
+    "image": "math_068.jpg",
+    "expression": "93-46",
+    "display_expression": "93-46",
+    "answer": 47,
+    "tokens": [
+      "9",
+      "3",
+      "-",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "image": "math_069.jpg",
+    "expression": "19x10",
+    "display_expression": "19x10",
+    "answer": 190,
+    "tokens": [
+      "1",
+      "9",
+      "x",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "image": "math_070.jpg",
+    "expression": "1x5",
+    "display_expression": "一x五",
+    "answer": 5,
+    "tokens": [
+      "一",
+      "x",
+      "五"
+    ]
+  },
+  {
+    "image": "math_071.jpg",
+    "expression": "6x2",
+    "display_expression": "6x2",
+    "answer": 12,
+    "tokens": [
+      "6",
+      "x",
+      "2"
+    ]
+  },
+  {
+    "image": "math_072.jpg",
+    "expression": "5+9",
+    "display_expression": "五+九",
+    "answer": 14,
+    "tokens": [
+      "五",
+      "+",
+      "九"
+    ]
+  },
+  {
+    "image": "math_073.jpg",
+    "expression": "1x6",
+    "display_expression": "一x六",
+    "answer": 6,
+    "tokens": [
+      "一",
+      "x",
+      "六"
+    ]
+  },
+  {
+    "image": "math_074.jpg",
+    "expression": "1x1",
+    "display_expression": "1x1",
+    "answer": 1,
+    "tokens": [
+      "1",
+      "x",
+      "1"
+    ]
+  },
+  {
+    "image": "math_075.jpg",
+    "expression": "26+16",
+    "display_expression": "26+16",
+    "answer": 42,
+    "tokens": [
+      "2",
+      "6",
+      "+",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_076.jpg",
+    "expression": "52-3",
+    "display_expression": "52-3",
+    "answer": 49,
+    "tokens": [
+      "5",
+      "2",
+      "-",
+      "3"
+    ]
+  },
+  {
+    "image": "math_077.jpg",
+    "expression": "94-70",
+    "display_expression": "94-70",
+    "answer": 24,
+    "tokens": [
+      "9",
+      "4",
+      "-",
+      "7",
+      "0"
+    ]
+  },
+  {
+    "image": "math_078.jpg",
+    "expression": "63-28",
+    "display_expression": "63-28",
+    "answer": 35,
+    "tokens": [
+      "6",
+      "3",
+      "-",
+      "2",
+      "8"
+    ]
+  },
+  {
+    "image": "math_079.jpg",
+    "expression": "60-41",
+    "display_expression": "60-41",
+    "answer": 19,
+    "tokens": [
+      "6",
+      "0",
+      "-",
+      "4",
+      "1"
+    ]
+  },
+  {
+    "image": "math_080.jpg",
+    "expression": "72+80",
+    "display_expression": "72+80",
+    "answer": 152,
+    "tokens": [
+      "7",
+      "2",
+      "+",
+      "8",
+      "0"
+    ]
+  },
+  {
+    "image": "math_081.jpg",
+    "expression": "87+73",
+    "display_expression": "87+73",
+    "answer": 160,
+    "tokens": [
+      "8",
+      "7",
+      "+",
+      "7",
+      "3"
+    ]
+  },
+  {
+    "image": "math_082.jpg",
+    "expression": "2x4",
+    "display_expression": "二x四",
+    "answer": 8,
+    "tokens": [
+      "二",
+      "x",
+      "四"
+    ]
+  },
+  {
+    "image": "math_083.jpg",
+    "expression": "3+1",
+    "display_expression": "三+一",
+    "answer": 4,
+    "tokens": [
+      "三",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_084.jpg",
+    "expression": "20x18",
+    "display_expression": "20x18",
+    "answer": 360,
+    "tokens": [
+      "2",
+      "0",
+      "x",
+      "1",
+      "8"
+    ]
+  },
+  {
+    "image": "math_085.jpg",
+    "expression": "47-13",
+    "display_expression": "47-13",
+    "answer": 34,
+    "tokens": [
+      "4",
+      "7",
+      "-",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_086.jpg",
+    "expression": "17x13",
+    "display_expression": "17x13",
+    "answer": 221,
+    "tokens": [
+      "1",
+      "7",
+      "x",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_087.jpg",
+    "expression": "8+91",
+    "display_expression": "8+91",
+    "answer": 99,
+    "tokens": [
+      "8",
+      "+",
+      "9",
+      "1"
+    ]
+  },
+  {
+    "image": "math_088.jpg",
+    "expression": "45+48",
+    "display_expression": "45+48",
+    "answer": 93,
+    "tokens": [
+      "4",
+      "5",
+      "+",
+      "4",
+      "8"
+    ]
+  },
+  {
+    "image": "math_089.jpg",
+    "expression": "18x0",
+    "display_expression": "18x0",
+    "answer": 0,
+    "tokens": [
+      "1",
+      "8",
+      "x",
+      "0"
+    ]
+  },
+  {
+    "image": "math_090.jpg",
+    "expression": "43-27",
+    "display_expression": "43-27",
+    "answer": 16,
+    "tokens": [
+      "4",
+      "3",
+      "-",
+      "2",
+      "7"
+    ]
+  },
+  {
+    "image": "math_091.jpg",
+    "expression": "1x5",
+    "display_expression": "一x五",
+    "answer": 5,
+    "tokens": [
+      "一",
+      "x",
+      "五"
+    ]
+  },
+  {
+    "image": "math_092.jpg",
+    "expression": "38-22",
+    "display_expression": "38-22",
+    "answer": 16,
+    "tokens": [
+      "3",
+      "8",
+      "-",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "image": "math_093.jpg",
+    "expression": "1+6",
+    "display_expression": "一+六",
+    "answer": 7,
+    "tokens": [
+      "一",
+      "+",
+      "六"
+    ]
+  },
+  {
+    "image": "math_094.jpg",
+    "expression": "66-32",
+    "display_expression": "66-32",
+    "answer": 34,
+    "tokens": [
+      "6",
+      "6",
+      "-",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "image": "math_095.jpg",
+    "expression": "7x2",
+    "display_expression": "七x二",
+    "answer": 14,
+    "tokens": [
+      "七",
+      "x",
+      "二"
+    ]
+  },
+  {
+    "image": "math_096.jpg",
+    "expression": "20x11",
+    "display_expression": "20x11",
+    "answer": 220,
+    "tokens": [
+      "2",
+      "0",
+      "x",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_097.jpg",
+    "expression": "0+1",
+    "display_expression": "零+一",
+    "answer": 1,
+    "tokens": [
+      "零",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_098.jpg",
+    "expression": "77+15",
+    "display_expression": "77+15",
+    "answer": 92,
+    "tokens": [
+      "7",
+      "7",
+      "+",
+      "1",
+      "5"
+    ]
+  },
+  {
+    "image": "math_099.jpg",
+    "expression": "18x10",
+    "display_expression": "18x10",
+    "answer": 180,
+    "tokens": [
+      "1",
+      "8",
+      "x",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "image": "math_100.jpg",
+    "expression": "5+66",
+    "display_expression": "5+66",
+    "answer": 71,
+    "tokens": [
+      "5",
+      "+",
+      "6",
+      "6"
+    ]
+  },
+  {
+    "image": "math_101.jpg",
+    "expression": "2+8",
+    "display_expression": "二+八",
+    "answer": 10,
+    "tokens": [
+      "二",
+      "+",
+      "八"
+    ]
+  },
+  {
+    "image": "math_102.jpg",
+    "expression": "2x16",
+    "display_expression": "2x16",
+    "answer": 32,
+    "tokens": [
+      "2",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_103.jpg",
+    "expression": "1x16",
+    "display_expression": "1x16",
+    "answer": 16,
+    "tokens": [
+      "1",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_104.jpg",
+    "expression": "72-33",
+    "display_expression": "72-33",
+    "answer": 39,
+    "tokens": [
+      "7",
+      "2",
+      "-",
+      "3",
+      "3"
+    ]
+  },
+  {
+    "image": "math_105.jpg",
+    "expression": "2+7",
+    "display_expression": "二+七",
+    "answer": 9,
+    "tokens": [
+      "二",
+      "+",
+      "七"
+    ]
+  },
+  {
+    "image": "math_106.jpg",
+    "expression": "4-3",
+    "display_expression": "四-三",
+    "answer": 1,
+    "tokens": [
+      "四",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_107.jpg",
+    "expression": "5-3",
+    "display_expression": "五-三",
+    "answer": 2,
+    "tokens": [
+      "五",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_108.jpg",
+    "expression": "57+71",
+    "display_expression": "57+71",
+    "answer": 128,
+    "tokens": [
+      "5",
+      "7",
+      "+",
+      "7",
+      "1"
+    ]
+  },
+  {
+    "image": "math_109.jpg",
+    "expression": "83+51",
+    "display_expression": "83+51",
+    "answer": 134,
+    "tokens": [
+      "8",
+      "3",
+      "+",
+      "5",
+      "1"
+    ]
+  },
+  {
+    "image": "math_110.jpg",
+    "expression": "6x7",
+    "display_expression": "六x七",
+    "answer": 42,
+    "tokens": [
+      "六",
+      "x",
+      "七"
+    ]
+  },
+  {
+    "image": "math_111.jpg",
+    "expression": "47+4",
+    "display_expression": "47+4",
+    "answer": 51,
+    "tokens": [
+      "4",
+      "7",
+      "+",
+      "4"
+    ]
+  },
+  {
+    "image": "math_112.jpg",
+    "expression": "99-91",
+    "display_expression": "99-91",
+    "answer": 8,
+    "tokens": [
+      "9",
+      "9",
+      "-",
+      "9",
+      "1"
+    ]
+  },
+  {
+    "image": "math_113.jpg",
+    "expression": "8+2",
+    "display_expression": "八+二",
+    "answer": 10,
+    "tokens": [
+      "八",
+      "+",
+      "二"
+    ]
+  },
+  {
+    "image": "math_114.jpg",
+    "expression": "1x0",
+    "display_expression": "一x零",
+    "answer": 0,
+    "tokens": [
+      "一",
+      "x",
+      "零"
+    ]
+  },
+  {
+    "image": "math_115.jpg",
+    "expression": "0+7",
+    "display_expression": "零+七",
+    "answer": 7,
+    "tokens": [
+      "零",
+      "+",
+      "七"
+    ]
+  },
+  {
+    "image": "math_116.jpg",
+    "expression": "5+2",
+    "display_expression": "五+二",
+    "answer": 7,
+    "tokens": [
+      "五",
+      "+",
+      "二"
+    ]
+  },
+  {
+    "image": "math_117.jpg",
+    "expression": "4x4",
+    "display_expression": "四x四",
+    "answer": 16,
+    "tokens": [
+      "四",
+      "x",
+      "四"
+    ]
+  },
+  {
+    "image": "math_118.jpg",
+    "expression": "1+1",
+    "display_expression": "一+一",
+    "answer": 2,
+    "tokens": [
+      "一",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_119.jpg",
+    "expression": "12+23",
+    "display_expression": "12+23",
+    "answer": 35,
+    "tokens": [
+      "1",
+      "2",
+      "+",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "image": "math_120.jpg",
+    "expression": "1x9",
+    "display_expression": "1x9",
+    "answer": 9,
+    "tokens": [
+      "1",
+      "x",
+      "9"
+    ]
+  },
+  {
+    "image": "math_121.jpg",
+    "expression": "92+9",
+    "display_expression": "92+9",
+    "answer": 101,
+    "tokens": [
+      "9",
+      "2",
+      "+",
+      "9"
+    ]
+  },
+  {
+    "image": "math_122.jpg",
+    "expression": "5x11",
+    "display_expression": "5x11",
+    "answer": 55,
+    "tokens": [
+      "5",
+      "x",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_123.jpg",
+    "expression": "86-79",
+    "display_expression": "86-79",
+    "answer": 7,
+    "tokens": [
+      "8",
+      "6",
+      "-",
+      "7",
+      "9"
+    ]
+  },
+  {
+    "image": "math_124.jpg",
+    "expression": "59+67",
+    "display_expression": "59+67",
+    "answer": 126,
+    "tokens": [
+      "5",
+      "9",
+      "+",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "image": "math_125.jpg",
+    "expression": "3+1",
+    "display_expression": "三+一",
+    "answer": 4,
+    "tokens": [
+      "三",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_126.jpg",
+    "expression": "11+89",
+    "display_expression": "11+89",
+    "answer": 100,
+    "tokens": [
+      "1",
+      "1",
+      "+",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "image": "math_127.jpg",
+    "expression": "2x19",
+    "display_expression": "2x19",
+    "answer": 38,
+    "tokens": [
+      "2",
+      "x",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_128.jpg",
+    "expression": "48+80",
+    "display_expression": "48+80",
+    "answer": 128,
+    "tokens": [
+      "4",
+      "8",
+      "+",
+      "8",
+      "0"
+    ]
+  },
+  {
+    "image": "math_129.jpg",
+    "expression": "0x3",
+    "display_expression": "0x3",
+    "answer": 0,
+    "tokens": [
+      "0",
+      "x",
+      "3"
+    ]
+  },
+  {
+    "image": "math_130.jpg",
+    "expression": "6x8",
+    "display_expression": "六x八",
+    "answer": 48,
+    "tokens": [
+      "六",
+      "x",
+      "八"
+    ]
+  },
+  {
+    "image": "math_131.jpg",
+    "expression": "49-2",
+    "display_expression": "49-2",
+    "answer": 47,
+    "tokens": [
+      "4",
+      "9",
+      "-",
+      "2"
+    ]
+  },
+  {
+    "image": "math_132.jpg",
+    "expression": "4+7",
+    "display_expression": "四+七",
+    "answer": 11,
+    "tokens": [
+      "四",
+      "+",
+      "七"
+    ]
+  },
+  {
+    "image": "math_133.jpg",
+    "expression": "7x3",
+    "display_expression": "七x三",
+    "answer": 21,
+    "tokens": [
+      "七",
+      "x",
+      "三"
+    ]
+  },
+  {
+    "image": "math_134.jpg",
+    "expression": "33+91",
+    "display_expression": "33+91",
+    "answer": 124,
+    "tokens": [
+      "3",
+      "3",
+      "+",
+      "9",
+      "1"
+    ]
+  },
+  {
+    "image": "math_135.jpg",
+    "expression": "77+86",
+    "display_expression": "77+86",
+    "answer": 163,
+    "tokens": [
+      "7",
+      "7",
+      "+",
+      "8",
+      "6"
+    ]
+  },
+  {
+    "image": "math_136.jpg",
+    "expression": "63+80",
+    "display_expression": "63+80",
+    "answer": 143,
+    "tokens": [
+      "6",
+      "3",
+      "+",
+      "8",
+      "0"
+    ]
+  },
+  {
+    "image": "math_137.jpg",
+    "expression": "14x0",
+    "display_expression": "14x0",
+    "answer": 0,
+    "tokens": [
+      "1",
+      "4",
+      "x",
+      "0"
+    ]
+  },
+  {
+    "image": "math_138.jpg",
+    "expression": "7-1",
+    "display_expression": "七-一",
+    "answer": 6,
+    "tokens": [
+      "七",
+      "-",
+      "一"
+    ]
+  },
+  {
+    "image": "math_139.jpg",
+    "expression": "0x17",
+    "display_expression": "0x17",
+    "answer": 0,
+    "tokens": [
+      "0",
+      "x",
+      "1",
+      "7"
+    ]
+  },
+  {
+    "image": "math_140.jpg",
+    "expression": "69-60",
+    "display_expression": "69-60",
+    "answer": 9,
+    "tokens": [
+      "6",
+      "9",
+      "-",
+      "6",
+      "0"
+    ]
+  },
+  {
+    "image": "math_141.jpg",
+    "expression": "8x19",
+    "display_expression": "8x19",
+    "answer": 152,
+    "tokens": [
+      "8",
+      "x",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_142.jpg",
+    "expression": "9x4",
+    "display_expression": "九x四",
+    "answer": 36,
+    "tokens": [
+      "九",
+      "x",
+      "四"
+    ]
+  },
+  {
+    "image": "math_143.jpg",
+    "expression": "95-86",
+    "display_expression": "95-86",
+    "answer": 9,
+    "tokens": [
+      "9",
+      "5",
+      "-",
+      "8",
+      "6"
+    ]
+  },
+  {
+    "image": "math_144.jpg",
+    "expression": "4+9",
+    "display_expression": "四+九",
+    "answer": 13,
+    "tokens": [
+      "四",
+      "+",
+      "九"
+    ]
+  },
+  {
+    "image": "math_145.jpg",
+    "expression": "49+99",
+    "display_expression": "49+99",
+    "answer": 148,
+    "tokens": [
+      "4",
+      "9",
+      "+",
+      "9",
+      "9"
+    ]
+  },
+  {
+    "image": "math_146.jpg",
+    "expression": "76-12",
+    "display_expression": "76-12",
+    "answer": 64,
+    "tokens": [
+      "7",
+      "6",
+      "-",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "image": "math_147.jpg",
+    "expression": "13x13",
+    "display_expression": "13x13",
+    "answer": 169,
+    "tokens": [
+      "1",
+      "3",
+      "x",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_148.jpg",
+    "expression": "4x9",
+    "display_expression": "四x九",
+    "answer": 36,
+    "tokens": [
+      "四",
+      "x",
+      "九"
+    ]
+  },
+  {
+    "image": "math_149.jpg",
+    "expression": "98-39",
+    "display_expression": "98-39",
+    "answer": 59,
+    "tokens": [
+      "9",
+      "8",
+      "-",
+      "3",
+      "9"
+    ]
+  },
+  {
+    "image": "math_150.jpg",
+    "expression": "6x4",
+    "display_expression": "六x四",
+    "answer": 24,
+    "tokens": [
+      "六",
+      "x",
+      "四"
+    ]
+  },
+  {
+    "image": "math_151.jpg",
+    "expression": "16x3",
+    "display_expression": "16x3",
+    "answer": 48,
+    "tokens": [
+      "1",
+      "6",
+      "x",
+      "3"
+    ]
+  },
+  {
+    "image": "math_152.jpg",
+    "expression": "8+2",
+    "display_expression": "八+二",
+    "answer": 10,
+    "tokens": [
+      "八",
+      "+",
+      "二"
+    ]
+  },
+  {
+    "image": "math_153.jpg",
+    "expression": "2x4",
+    "display_expression": "2x4",
+    "answer": 8,
+    "tokens": [
+      "2",
+      "x",
+      "4"
+    ]
+  },
+  {
+    "image": "math_154.jpg",
+    "expression": "48+19",
+    "display_expression": "48+19",
+    "answer": 67,
+    "tokens": [
+      "4",
+      "8",
+      "+",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_155.jpg",
+    "expression": "33+26",
+    "display_expression": "33+26",
+    "answer": 59,
+    "tokens": [
+      "3",
+      "3",
+      "+",
+      "2",
+      "6"
+    ]
+  },
+  {
+    "image": "math_156.jpg",
+    "expression": "17+7",
+    "display_expression": "17+7",
+    "answer": 24,
+    "tokens": [
+      "1",
+      "7",
+      "+",
+      "7"
+    ]
+  },
+  {
+    "image": "math_157.jpg",
+    "expression": "3+5",
+    "display_expression": "三+五",
+    "answer": 8,
+    "tokens": [
+      "三",
+      "+",
+      "五"
+    ]
+  },
+  {
+    "image": "math_158.jpg",
+    "expression": "74-15",
+    "display_expression": "74-15",
+    "answer": 59,
+    "tokens": [
+      "7",
+      "4",
+      "-",
+      "1",
+      "5"
+    ]
+  },
+  {
+    "image": "math_159.jpg",
+    "expression": "6-4",
+    "display_expression": "六-四",
+    "answer": 2,
+    "tokens": [
+      "六",
+      "-",
+      "四"
+    ]
+  },
+  {
+    "image": "math_160.jpg",
+    "expression": "58+88",
+    "display_expression": "58+88",
+    "answer": 146,
+    "tokens": [
+      "5",
+      "8",
+      "+",
+      "8",
+      "8"
+    ]
+  },
+  {
+    "image": "math_161.jpg",
+    "expression": "20x19",
+    "display_expression": "20x19",
+    "answer": 380,
+    "tokens": [
+      "2",
+      "0",
+      "x",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_162.jpg",
+    "expression": "2x12",
+    "display_expression": "2x12",
+    "answer": 24,
+    "tokens": [
+      "2",
+      "x",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "image": "math_163.jpg",
+    "expression": "0+9",
+    "display_expression": "零+九",
+    "answer": 9,
+    "tokens": [
+      "零",
+      "+",
+      "九"
+    ]
+  },
+  {
+    "image": "math_164.jpg",
+    "expression": "9x8",
+    "display_expression": "9x8",
+    "answer": 72,
+    "tokens": [
+      "9",
+      "x",
+      "8"
+    ]
+  },
+  {
+    "image": "math_165.jpg",
+    "expression": "6x5",
+    "display_expression": "6x5",
+    "answer": 30,
+    "tokens": [
+      "6",
+      "x",
+      "5"
+    ]
+  },
+  {
+    "image": "math_166.jpg",
+    "expression": "19x0",
+    "display_expression": "19x0",
+    "answer": 0,
+    "tokens": [
+      "1",
+      "9",
+      "x",
+      "0"
+    ]
+  },
+  {
+    "image": "math_167.jpg",
+    "expression": "80-23",
+    "display_expression": "80-23",
+    "answer": 57,
+    "tokens": [
+      "8",
+      "0",
+      "-",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "image": "math_168.jpg",
+    "expression": "84+93",
+    "display_expression": "84+93",
+    "answer": 177,
+    "tokens": [
+      "8",
+      "4",
+      "+",
+      "9",
+      "3"
+    ]
+  },
+  {
+    "image": "math_169.jpg",
+    "expression": "92-22",
+    "display_expression": "92-22",
+    "answer": 70,
+    "tokens": [
+      "9",
+      "2",
+      "-",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "image": "math_170.jpg",
+    "expression": "10x12",
+    "display_expression": "10x12",
+    "answer": 120,
+    "tokens": [
+      "1",
+      "0",
+      "x",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "image": "math_171.jpg",
+    "expression": "19x5",
+    "display_expression": "19x5",
+    "answer": 95,
+    "tokens": [
+      "1",
+      "9",
+      "x",
+      "5"
+    ]
+  },
+  {
+    "image": "math_172.jpg",
+    "expression": "25-18",
+    "display_expression": "25-18",
+    "answer": 7,
+    "tokens": [
+      "2",
+      "5",
+      "-",
+      "1",
+      "8"
+    ]
+  },
+  {
+    "image": "math_173.jpg",
+    "expression": "4+0",
+    "display_expression": "四+零",
+    "answer": 4,
+    "tokens": [
+      "四",
+      "+",
+      "零"
+    ]
+  },
+  {
+    "image": "math_174.jpg",
+    "expression": "97+42",
+    "display_expression": "97+42",
+    "answer": 139,
+    "tokens": [
+      "9",
+      "7",
+      "+",
+      "4",
+      "2"
+    ]
+  },
+  {
+    "image": "math_175.jpg",
+    "expression": "18x11",
+    "display_expression": "18x11",
+    "answer": 198,
+    "tokens": [
+      "1",
+      "8",
+      "x",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_176.jpg",
+    "expression": "67-12",
+    "display_expression": "67-12",
+    "answer": 55,
+    "tokens": [
+      "6",
+      "7",
+      "-",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "image": "math_177.jpg",
+    "expression": "24+55",
+    "display_expression": "24+55",
+    "answer": 79,
+    "tokens": [
+      "2",
+      "4",
+      "+",
+      "5",
+      "5"
+    ]
+  },
+  {
+    "image": "math_178.jpg",
+    "expression": "9x7",
+    "display_expression": "9x7",
+    "answer": 63,
+    "tokens": [
+      "9",
+      "x",
+      "7"
+    ]
+  },
+  {
+    "image": "math_179.jpg",
+    "expression": "83-47",
+    "display_expression": "83-47",
+    "answer": 36,
+    "tokens": [
+      "8",
+      "3",
+      "-",
+      "4",
+      "7"
+    ]
+  },
+  {
+    "image": "math_180.jpg",
+    "expression": "7+1",
+    "display_expression": "七+一",
+    "answer": 8,
+    "tokens": [
+      "七",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_181.jpg",
+    "expression": "33-21",
+    "display_expression": "33-21",
+    "answer": 12,
+    "tokens": [
+      "3",
+      "3",
+      "-",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "image": "math_182.jpg",
+    "expression": "19x20",
+    "display_expression": "19x20",
+    "answer": 380,
+    "tokens": [
+      "1",
+      "9",
+      "x",
+      "2",
+      "0"
+    ]
+  },
+  {
+    "image": "math_183.jpg",
+    "expression": "8+7",
+    "display_expression": "八+七",
+    "answer": 15,
+    "tokens": [
+      "八",
+      "+",
+      "七"
+    ]
+  },
+  {
+    "image": "math_184.jpg",
+    "expression": "1+0",
+    "display_expression": "一+零",
+    "answer": 1,
+    "tokens": [
+      "一",
+      "+",
+      "零"
+    ]
+  },
+  {
+    "image": "math_185.jpg",
+    "expression": "6-3",
+    "display_expression": "六-三",
+    "answer": 3,
+    "tokens": [
+      "六",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_186.jpg",
+    "expression": "20x18",
+    "display_expression": "20x18",
+    "answer": 360,
+    "tokens": [
+      "2",
+      "0",
+      "x",
+      "1",
+      "8"
+    ]
+  },
+  {
+    "image": "math_187.jpg",
+    "expression": "12x16",
+    "display_expression": "12x16",
+    "answer": 192,
+    "tokens": [
+      "1",
+      "2",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_188.jpg",
+    "expression": "2x6",
+    "display_expression": "二x六",
+    "answer": 12,
+    "tokens": [
+      "二",
+      "x",
+      "六"
+    ]
+  },
+  {
+    "image": "math_189.jpg",
+    "expression": "7-2",
+    "display_expression": "七-二",
+    "answer": 5,
+    "tokens": [
+      "七",
+      "-",
+      "二"
+    ]
+  },
+  {
+    "image": "math_190.jpg",
+    "expression": "7-3",
+    "display_expression": "七-三",
+    "answer": 4,
+    "tokens": [
+      "七",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_191.jpg",
+    "expression": "13x13",
+    "display_expression": "13x13",
+    "answer": 169,
+    "tokens": [
+      "1",
+      "3",
+      "x",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_192.jpg",
+    "expression": "15x19",
+    "display_expression": "15x19",
+    "answer": 285,
+    "tokens": [
+      "1",
+      "5",
+      "x",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_193.jpg",
+    "expression": "8-2",
+    "display_expression": "八-二",
+    "answer": 6,
+    "tokens": [
+      "八",
+      "-",
+      "二"
+    ]
+  },
+  {
+    "image": "math_194.jpg",
+    "expression": "13x5",
+    "display_expression": "13x5",
+    "answer": 65,
+    "tokens": [
+      "1",
+      "3",
+      "x",
+      "5"
+    ]
+  },
+  {
+    "image": "math_195.jpg",
+    "expression": "15x1",
+    "display_expression": "15x1",
+    "answer": 15,
+    "tokens": [
+      "1",
+      "5",
+      "x",
+      "1"
+    ]
+  },
+  {
+    "image": "math_196.jpg",
+    "expression": "67-11",
+    "display_expression": "67-11",
+    "answer": 56,
+    "tokens": [
+      "6",
+      "7",
+      "-",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_197.jpg",
+    "expression": "13+2",
+    "display_expression": "13+2",
+    "answer": 15,
+    "tokens": [
+      "1",
+      "3",
+      "+",
+      "2"
+    ]
+  },
+  {
+    "image": "math_198.jpg",
+    "expression": "71+61",
+    "display_expression": "71+61",
+    "answer": 132,
+    "tokens": [
+      "7",
+      "1",
+      "+",
+      "6",
+      "1"
+    ]
+  },
+  {
+    "image": "math_199.jpg",
+    "expression": "2x12",
+    "display_expression": "2x12",
+    "answer": 24,
+    "tokens": [
+      "2",
+      "x",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "image": "math_200.jpg",
+    "expression": "72+69",
+    "display_expression": "72+69",
+    "answer": 141,
+    "tokens": [
+      "7",
+      "2",
+      "+",
+      "6",
+      "9"
+    ]
+  },
+  {
+    "image": "math_201.jpg",
+    "expression": "50+19",
+    "display_expression": "50+19",
+    "answer": 69,
+    "tokens": [
+      "5",
+      "0",
+      "+",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_202.jpg",
+    "expression": "8-3",
+    "display_expression": "八-三",
+    "answer": 5,
+    "tokens": [
+      "八",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_203.jpg",
+    "expression": "96-71",
+    "display_expression": "96-71",
+    "answer": 25,
+    "tokens": [
+      "9",
+      "6",
+      "-",
+      "7",
+      "1"
+    ]
+  },
+  {
+    "image": "math_204.jpg",
+    "expression": "49+54",
+    "display_expression": "49+54",
+    "answer": 103,
+    "tokens": [
+      "4",
+      "9",
+      "+",
+      "5",
+      "4"
+    ]
+  },
+  {
+    "image": "math_205.jpg",
+    "expression": "9x7",
+    "display_expression": "九x七",
+    "answer": 63,
+    "tokens": [
+      "九",
+      "x",
+      "七"
+    ]
+  },
+  {
+    "image": "math_206.jpg",
+    "expression": "3x2",
+    "display_expression": "三x二",
+    "answer": 6,
+    "tokens": [
+      "三",
+      "x",
+      "二"
+    ]
+  },
+  {
+    "image": "math_207.jpg",
+    "expression": "17x5",
+    "display_expression": "17x5",
+    "answer": 85,
+    "tokens": [
+      "1",
+      "7",
+      "x",
+      "5"
+    ]
+  },
+  {
+    "image": "math_208.jpg",
+    "expression": "3+78",
+    "display_expression": "3+78",
+    "answer": 81,
+    "tokens": [
+      "3",
+      "+",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "image": "math_209.jpg",
+    "expression": "5x1",
+    "display_expression": "五x一",
+    "answer": 5,
+    "tokens": [
+      "五",
+      "x",
+      "一"
+    ]
+  },
+  {
+    "image": "math_210.jpg",
+    "expression": "88+73",
+    "display_expression": "88+73",
+    "answer": 161,
+    "tokens": [
+      "8",
+      "8",
+      "+",
+      "7",
+      "3"
+    ]
+  },
+  {
+    "image": "math_211.jpg",
+    "expression": "6x17",
+    "display_expression": "6x17",
+    "answer": 102,
+    "tokens": [
+      "6",
+      "x",
+      "1",
+      "7"
+    ]
+  },
+  {
+    "image": "math_212.jpg",
+    "expression": "7x3",
+    "display_expression": "七x三",
+    "answer": 21,
+    "tokens": [
+      "七",
+      "x",
+      "三"
+    ]
+  },
+  {
+    "image": "math_213.jpg",
+    "expression": "81-79",
+    "display_expression": "81-79",
+    "answer": 2,
+    "tokens": [
+      "8",
+      "1",
+      "-",
+      "7",
+      "9"
+    ]
+  },
+  {
+    "image": "math_214.jpg",
+    "expression": "9-4",
+    "display_expression": "九-四",
+    "answer": 5,
+    "tokens": [
+      "九",
+      "-",
+      "四"
+    ]
+  },
+  {
+    "image": "math_215.jpg",
+    "expression": "34-27",
+    "display_expression": "34-27",
+    "answer": 7,
+    "tokens": [
+      "3",
+      "4",
+      "-",
+      "2",
+      "7"
+    ]
+  },
+  {
+    "image": "math_216.jpg",
+    "expression": "8x16",
+    "display_expression": "8x16",
+    "answer": 128,
+    "tokens": [
+      "8",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_217.jpg",
+    "expression": "18x16",
+    "display_expression": "18x16",
+    "answer": 288,
+    "tokens": [
+      "1",
+      "8",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_218.jpg",
+    "expression": "45+56",
+    "display_expression": "45+56",
+    "answer": 101,
+    "tokens": [
+      "4",
+      "5",
+      "+",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "image": "math_219.jpg",
+    "expression": "16x16",
+    "display_expression": "16x16",
+    "answer": 256,
+    "tokens": [
+      "1",
+      "6",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_220.jpg",
+    "expression": "3+92",
+    "display_expression": "3+92",
+    "answer": 95,
+    "tokens": [
+      "3",
+      "+",
+      "9",
+      "2"
+    ]
+  },
+  {
+    "image": "math_221.jpg",
+    "expression": "53+40",
+    "display_expression": "53+40",
+    "answer": 93,
+    "tokens": [
+      "5",
+      "3",
+      "+",
+      "4",
+      "0"
+    ]
+  },
+  {
+    "image": "math_222.jpg",
+    "expression": "1-0",
+    "display_expression": "一-零",
+    "answer": 1,
+    "tokens": [
+      "一",
+      "-",
+      "零"
+    ]
+  },
+  {
+    "image": "math_223.jpg",
+    "expression": "4x5",
+    "display_expression": "四x五",
+    "answer": 20,
+    "tokens": [
+      "四",
+      "x",
+      "五"
+    ]
+  },
+  {
+    "image": "math_224.jpg",
+    "expression": "2+1",
+    "display_expression": "二+一",
+    "answer": 3,
+    "tokens": [
+      "二",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_225.jpg",
+    "expression": "6-3",
+    "display_expression": "六-三",
+    "answer": 3,
+    "tokens": [
+      "六",
+      "-",
+      "三"
+    ]
+  },
+  {
+    "image": "math_226.jpg",
+    "expression": "20x3",
+    "display_expression": "20x3",
+    "answer": 60,
+    "tokens": [
+      "2",
+      "0",
+      "x",
+      "3"
+    ]
+  },
+  {
+    "image": "math_227.jpg",
+    "expression": "43+86",
+    "display_expression": "43+86",
+    "answer": 129,
+    "tokens": [
+      "4",
+      "3",
+      "+",
+      "8",
+      "6"
+    ]
+  },
+  {
+    "image": "math_228.jpg",
+    "expression": "52+75",
+    "display_expression": "52+75",
+    "answer": 127,
+    "tokens": [
+      "5",
+      "2",
+      "+",
+      "7",
+      "5"
+    ]
+  },
+  {
+    "image": "math_229.jpg",
+    "expression": "2+51",
+    "display_expression": "2+51",
+    "answer": 53,
+    "tokens": [
+      "2",
+      "+",
+      "5",
+      "1"
+    ]
+  },
+  {
+    "image": "math_230.jpg",
+    "expression": "2x7",
+    "display_expression": "二x七",
+    "answer": 14,
+    "tokens": [
+      "二",
+      "x",
+      "七"
+    ]
+  },
+  {
+    "image": "math_231.jpg",
+    "expression": "25+78",
+    "display_expression": "25+78",
+    "answer": 103,
+    "tokens": [
+      "2",
+      "5",
+      "+",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "image": "math_232.jpg",
+    "expression": "87+44",
+    "display_expression": "87+44",
+    "answer": 131,
+    "tokens": [
+      "8",
+      "7",
+      "+",
+      "4",
+      "4"
+    ]
+  },
+  {
+    "image": "math_233.jpg",
+    "expression": "4+8",
+    "display_expression": "四+八",
+    "answer": 12,
+    "tokens": [
+      "四",
+      "+",
+      "八"
+    ]
+  },
+  {
+    "image": "math_234.jpg",
+    "expression": "31+70",
+    "display_expression": "31+70",
+    "answer": 101,
+    "tokens": [
+      "3",
+      "1",
+      "+",
+      "7",
+      "0"
+    ]
+  },
+  {
+    "image": "math_235.jpg",
+    "expression": "13x13",
+    "display_expression": "13x13",
+    "answer": 169,
+    "tokens": [
+      "1",
+      "3",
+      "x",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_236.jpg",
+    "expression": "9x1",
+    "display_expression": "九x一",
+    "answer": 9,
+    "tokens": [
+      "九",
+      "x",
+      "一"
+    ]
+  },
+  {
+    "image": "math_237.jpg",
+    "expression": "8x7",
+    "display_expression": "八x七",
+    "answer": 56,
+    "tokens": [
+      "八",
+      "x",
+      "七"
+    ]
+  },
+  {
+    "image": "math_238.jpg",
+    "expression": "15x19",
+    "display_expression": "15x19",
+    "answer": 285,
+    "tokens": [
+      "1",
+      "5",
+      "x",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_239.jpg",
+    "expression": "65-34",
+    "display_expression": "65-34",
+    "answer": 31,
+    "tokens": [
+      "6",
+      "5",
+      "-",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "image": "math_240.jpg",
+    "expression": "87+28",
+    "display_expression": "87+28",
+    "answer": 115,
+    "tokens": [
+      "8",
+      "7",
+      "+",
+      "2",
+      "8"
+    ]
+  },
+  {
+    "image": "math_241.jpg",
+    "expression": "6x8",
+    "display_expression": "6x8",
+    "answer": 48,
+    "tokens": [
+      "6",
+      "x",
+      "8"
+    ]
+  },
+  {
+    "image": "math_242.jpg",
+    "expression": "32+99",
+    "display_expression": "32+99",
+    "answer": 131,
+    "tokens": [
+      "3",
+      "2",
+      "+",
+      "9",
+      "9"
+    ]
+  },
+  {
+    "image": "math_243.jpg",
+    "expression": "2+6",
+    "display_expression": "二+六",
+    "answer": 8,
+    "tokens": [
+      "二",
+      "+",
+      "六"
+    ]
+  },
+  {
+    "image": "math_244.jpg",
+    "expression": "18x1",
+    "display_expression": "18x1",
+    "answer": 18,
+    "tokens": [
+      "1",
+      "8",
+      "x",
+      "1"
+    ]
+  },
+  {
+    "image": "math_245.jpg",
+    "expression": "10+46",
+    "display_expression": "10+46",
+    "answer": 56,
+    "tokens": [
+      "1",
+      "0",
+      "+",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "image": "math_246.jpg",
+    "expression": "9-5",
+    "display_expression": "九-五",
+    "answer": 4,
+    "tokens": [
+      "九",
+      "-",
+      "五"
+    ]
+  },
+  {
+    "image": "math_247.jpg",
+    "expression": "5+8",
+    "display_expression": "五+八",
+    "answer": 13,
+    "tokens": [
+      "五",
+      "+",
+      "八"
+    ]
+  },
+  {
+    "image": "math_248.jpg",
+    "expression": "42+66",
+    "display_expression": "42+66",
+    "answer": 108,
+    "tokens": [
+      "4",
+      "2",
+      "+",
+      "6",
+      "6"
+    ]
+  },
+  {
+    "image": "math_249.jpg",
+    "expression": "97-22",
+    "display_expression": "97-22",
+    "answer": 75,
+    "tokens": [
+      "9",
+      "7",
+      "-",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "image": "math_250.jpg",
+    "expression": "79+34",
+    "display_expression": "79+34",
+    "answer": 113,
+    "tokens": [
+      "7",
+      "9",
+      "+",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "image": "math_251.jpg",
+    "expression": "11+82",
+    "display_expression": "11+82",
+    "answer": 93,
+    "tokens": [
+      "1",
+      "1",
+      "+",
+      "8",
+      "2"
+    ]
+  },
+  {
+    "image": "math_252.jpg",
+    "expression": "8+2",
+    "display_expression": "八+二",
+    "answer": 10,
+    "tokens": [
+      "八",
+      "+",
+      "二"
+    ]
+  },
+  {
+    "image": "math_253.jpg",
+    "expression": "80+31",
+    "display_expression": "80+31",
+    "answer": 111,
+    "tokens": [
+      "8",
+      "0",
+      "+",
+      "3",
+      "1"
+    ]
+  },
+  {
+    "image": "math_254.jpg",
+    "expression": "8-6",
+    "display_expression": "八-六",
+    "answer": 2,
+    "tokens": [
+      "八",
+      "-",
+      "六"
+    ]
+  },
+  {
+    "image": "math_255.jpg",
+    "expression": "48+97",
+    "display_expression": "48+97",
+    "answer": 145,
+    "tokens": [
+      "4",
+      "8",
+      "+",
+      "9",
+      "7"
+    ]
+  },
+  {
+    "image": "math_256.jpg",
+    "expression": "31+63",
+    "display_expression": "31+63",
+    "answer": 94,
+    "tokens": [
+      "3",
+      "1",
+      "+",
+      "6",
+      "3"
+    ]
+  },
+  {
+    "image": "math_257.jpg",
+    "expression": "14x16",
+    "display_expression": "14x16",
+    "answer": 224,
+    "tokens": [
+      "1",
+      "4",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_258.jpg",
+    "expression": "82-70",
+    "display_expression": "82-70",
+    "answer": 12,
+    "tokens": [
+      "8",
+      "2",
+      "-",
+      "7",
+      "0"
+    ]
+  },
+  {
+    "image": "math_259.jpg",
+    "expression": "0+2",
+    "display_expression": "零+二",
+    "answer": 2,
+    "tokens": [
+      "零",
+      "+",
+      "二"
+    ]
+  },
+  {
+    "image": "math_260.jpg",
+    "expression": "19x13",
+    "display_expression": "19x13",
+    "answer": 247,
+    "tokens": [
+      "1",
+      "9",
+      "x",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "image": "math_261.jpg",
+    "expression": "15-5",
+    "display_expression": "15-5",
+    "answer": 10,
+    "tokens": [
+      "1",
+      "5",
+      "-",
+      "5"
+    ]
+  },
+  {
+    "image": "math_262.jpg",
+    "expression": "2+6",
+    "display_expression": "二+六",
+    "answer": 8,
+    "tokens": [
+      "二",
+      "+",
+      "六"
+    ]
+  },
+  {
+    "image": "math_263.jpg",
+    "expression": "8x18",
+    "display_expression": "8x18",
+    "answer": 144,
+    "tokens": [
+      "8",
+      "x",
+      "1",
+      "8"
+    ]
+  },
+  {
+    "image": "math_264.jpg",
+    "expression": "20x8",
+    "display_expression": "20x8",
+    "answer": 160,
+    "tokens": [
+      "2",
+      "0",
+      "x",
+      "8"
+    ]
+  },
+  {
+    "image": "math_265.jpg",
+    "expression": "6+0",
+    "display_expression": "六+零",
+    "answer": 6,
+    "tokens": [
+      "六",
+      "+",
+      "零"
+    ]
+  },
+  {
+    "image": "math_266.jpg",
+    "expression": "9x7",
+    "display_expression": "九x七",
+    "answer": 63,
+    "tokens": [
+      "九",
+      "x",
+      "七"
+    ]
+  },
+  {
+    "image": "math_267.jpg",
+    "expression": "17x17",
+    "display_expression": "17x17",
+    "answer": 289,
+    "tokens": [
+      "1",
+      "7",
+      "x",
+      "1",
+      "7"
+    ]
+  },
+  {
+    "image": "math_268.jpg",
+    "expression": "9-1",
+    "display_expression": "九-一",
+    "answer": 8,
+    "tokens": [
+      "九",
+      "-",
+      "一"
+    ]
+  },
+  {
+    "image": "math_269.jpg",
+    "expression": "9x7",
+    "display_expression": "九x七",
+    "answer": 63,
+    "tokens": [
+      "九",
+      "x",
+      "七"
+    ]
+  },
+  {
+    "image": "math_270.jpg",
+    "expression": "32+22",
+    "display_expression": "32+22",
+    "answer": 54,
+    "tokens": [
+      "3",
+      "2",
+      "+",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "image": "math_271.jpg",
+    "expression": "73-8",
+    "display_expression": "73-8",
+    "answer": 65,
+    "tokens": [
+      "7",
+      "3",
+      "-",
+      "8"
+    ]
+  },
+  {
+    "image": "math_272.jpg",
+    "expression": "12x16",
+    "display_expression": "12x16",
+    "answer": 192,
+    "tokens": [
+      "1",
+      "2",
+      "x",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "image": "math_273.jpg",
+    "expression": "1+6",
+    "display_expression": "一+六",
+    "answer": 7,
+    "tokens": [
+      "一",
+      "+",
+      "六"
+    ]
+  },
+  {
+    "image": "math_274.jpg",
+    "expression": "26-10",
+    "display_expression": "26-10",
+    "answer": 16,
+    "tokens": [
+      "2",
+      "6",
+      "-",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "image": "math_275.jpg",
+    "expression": "5+1",
+    "display_expression": "五+一",
+    "answer": 6,
+    "tokens": [
+      "五",
+      "+",
+      "一"
+    ]
+  },
+  {
+    "image": "math_276.jpg",
+    "expression": "6x19",
+    "display_expression": "6x19",
+    "answer": 114,
+    "tokens": [
+      "6",
+      "x",
+      "1",
+      "9"
+    ]
+  },
+  {
+    "image": "math_277.jpg",
+    "expression": "41+87",
+    "display_expression": "41+87",
+    "answer": 128,
+    "tokens": [
+      "4",
+      "1",
+      "+",
+      "8",
+      "7"
+    ]
+  },
+  {
+    "image": "math_278.jpg",
+    "expression": "14+78",
+    "display_expression": "14+78",
+    "answer": 92,
+    "tokens": [
+      "1",
+      "4",
+      "+",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "image": "math_279.jpg",
+    "expression": "67+32",
+    "display_expression": "67+32",
+    "answer": 99,
+    "tokens": [
+      "6",
+      "7",
+      "+",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "image": "math_280.jpg",
+    "expression": "70+91",
+    "display_expression": "70+91",
+    "answer": 161,
+    "tokens": [
+      "7",
+      "0",
+      "+",
+      "9",
+      "1"
+    ]
+  },
+  {
+    "image": "math_281.jpg",
+    "expression": "4x7",
+    "display_expression": "4x7",
+    "answer": 28,
+    "tokens": [
+      "4",
+      "x",
+      "7"
+    ]
+  },
+  {
+    "image": "math_282.jpg",
+    "expression": "7+2",
+    "display_expression": "七+二",
+    "answer": 9,
+    "tokens": [
+      "七",
+      "+",
+      "二"
+    ]
+  },
+  {
+    "image": "math_283.jpg",
+    "expression": "6-5",
+    "display_expression": "六-五",
+    "answer": 1,
+    "tokens": [
+      "六",
+      "-",
+      "五"
+    ]
+  },
+  {
+    "image": "math_284.jpg",
+    "expression": "8-5",
+    "display_expression": "八-五",
+    "answer": 3,
+    "tokens": [
+      "八",
+      "-",
+      "五"
+    ]
+  },
+  {
+    "image": "math_285.jpg",
+    "expression": "2x5",
+    "display_expression": "二x五",
+    "answer": 10,
+    "tokens": [
+      "二",
+      "x",
+      "五"
+    ]
+  },
+  {
+    "image": "math_286.jpg",
+    "expression": "8+4",
+    "display_expression": "八+四",
+    "answer": 12,
+    "tokens": [
+      "八",
+      "+",
+      "四"
+    ]
+  },
+  {
+    "image": "math_287.jpg",
+    "expression": "15+45",
+    "display_expression": "15+45",
+    "answer": 60,
+    "tokens": [
+      "1",
+      "5",
+      "+",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "image": "math_288.jpg",
+    "expression": "10x10",
+    "display_expression": "10x10",
+    "answer": 100,
+    "tokens": [
+      "1",
+      "0",
+      "x",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "image": "math_289.jpg",
+    "expression": "9-1",
+    "display_expression": "九-一",
+    "answer": 8,
+    "tokens": [
+      "九",
+      "-",
+      "一"
+    ]
+  },
+  {
+    "image": "math_290.jpg",
+    "expression": "11-11",
+    "display_expression": "11-11",
+    "answer": 0,
+    "tokens": [
+      "1",
+      "1",
+      "-",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "image": "math_291.jpg",
+    "expression": "17+29",
+    "display_expression": "17+29",
+    "answer": 46,
+    "tokens": [
+      "1",
+      "7",
+      "+",
+      "2",
+      "9"
+    ]
+  },
+  {
+    "image": "math_292.jpg",
+    "expression": "14x4",
+    "display_expression": "14x4",
+    "answer": 56,
+    "tokens": [
+      "1",
+      "4",
+      "x",
+      "4"
+    ]
+  },
+  {
+    "image": "math_293.jpg",
+    "expression": "65-50",
+    "display_expression": "65-50",
+    "answer": 15,
+    "tokens": [
+      "6",
+      "5",
+      "-",
+      "5",
+      "0"
+    ]
+  },
+  {
+    "image": "math_294.jpg",
+    "expression": "1+7",
+    "display_expression": "一+七",
+    "answer": 8,
+    "tokens": [
+      "一",
+      "+",
+      "七"
+    ]
+  },
+  {
+    "image": "math_295.jpg",
+    "expression": "41-17",
+    "display_expression": "41-17",
+    "answer": 24,
+    "tokens": [
+      "4",
+      "1",
+      "-",
+      "1",
+      "7"
+    ]
+  },
+  {
+    "image": "math_296.jpg",
+    "expression": "19+91",
+    "display_expression": "19+91",
+    "answer": 110,
+    "tokens": [
+      "1",
+      "9",
+      "+",
+      "9",
+      "1"
+    ]
+  },
+  {
+    "image": "math_297.jpg",
+    "expression": "55+59",
+    "display_expression": "55+59",
+    "answer": 114,
+    "tokens": [
+      "5",
+      "5",
+      "+",
+      "5",
+      "9"
+    ]
+  },
+  {
+    "image": "math_298.jpg",
+    "expression": "57+37",
+    "display_expression": "57+37",
+    "answer": 94,
+    "tokens": [
+      "5",
+      "7",
+      "+",
+      "3",
+      "7"
+    ]
+  },
+  {
+    "image": "math_299.jpg",
+    "expression": "6x2",
+    "display_expression": "六x二",
+    "answer": 12,
+    "tokens": [
+      "六",
+      "x",
+      "二"
+    ]
+  },
+  {
+    "image": "math_300.jpg",
+    "expression": "8x14",
+    "display_expression": "8x14",
+    "answer": 112,
+    "tokens": [
+      "8",
+      "x",
+      "1",
+      "4"
+    ]
+  }
+]

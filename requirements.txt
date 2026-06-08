@@ -1,3 +1,23 @@
-ultralytics
-opencv-python
-numpy
+# YOLOv8 及其依赖
+ultralytics>=8.0.0
+
+# PyTorch (GPU 版本 - CUDA 12.1)
+# GPU 版本：pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# 以下为 CPU 版本（已注释）
+# torch>=2.0.0
+# torchvision>=0.15.0
+# torchaudio>=2.0.0
+
+# 图像处理
+pillow>=9.0.0
+opencv-python>=4.5.0
+
+# 其他依赖
+pyyaml>=6.0
+matplotlib>=3.5.0
+numpy>=1.21.0
+tqdm>=4.64.0
