@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <title>验证码识别可视化</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page">
+    <!-- 顶部标题 -->
+    <header class="header">
+        <h1>验证码识别可视化</h1>
+    </header>
+
+    <!-- 主体：左侧（图片+上传） / 右侧（识别结果） -->
+    <main class="main">
+        <!-- 左侧 -->
+        <section class="left">
+            <!-- 原图 + 叠加图 -->
+            <div class="images-row">
+                <div class="image-box">
+                    <h3>原始图片</h3>
+                    <div class="canvas-wrap">
+                        <img id="originalImg" alt="原图" />
+                    </div>
+                </div>
+                <div class="image-box">
+                    <h3>识别叠加图</h3>
+                    <div class="canvas-wrap">
+                        <canvas id="overlayCanvas"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 上传栏 -->
+            <div class="upload-bar">
+                <div class="upload-title">图片上传</div>
+                <div class="upload-controls">
+                    <label class="btn">
+                        📁 选择文件夹
+                        <input type="file" id="folderInput" webkitdirectory directory multiple hidden />
+                    </label>
+                    <label class="btn">
+                        🖼️ 选择多张图片
+                        <input type="file" id="filesInput" multiple accept="image/*" hidden />
+                    </label>
+                    <span id="uploadStatus" class="status">尚未上传图片</span>
+                </div>
+            </div>
+
+            <!-- 翻页栏（移到上传下方） -->
+            <div class="nav-bar">
+                <button id="prevBtn" class="btn small">◀ 上一张</button>
+                <span id="pageInfo">0 / 0</span>
+                <button id="nextBtn" class="btn small">下一张 ▶</button>
+            </div>
+        </section>
+
+        <!-- 右侧：识别结果 -->
+        <aside class="right">
+            <div class="result-header">
+                <h3>识别结果</h3>
+                <button id="recognizeBtn" class="btn primary">识别</button>
+            </div>
+
+            <!-- 九宫格目标选择（仅九宫格识别时显示）-->
+            <div id="nineGridControls" class="nine-grid-controls hidden">
+                <div class="row">
+                    <label>目标类别：</label>
+                    <select id="targetClass"></select>
+                </div>
+                <div class="row" style="justify-content: flex-end;">
+                    <button id="reRecognizeBtn" class="btn small primary">选择并更新结果</button>
+                </div>
+            </div>
+
+            <!-- 结果展示 -->
+            <div id="resultArea" class="result-area">暂无结果</div>
+        </aside>
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

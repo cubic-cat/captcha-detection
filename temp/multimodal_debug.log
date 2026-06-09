@@ -142,3 +142,50 @@ API地址: http://localhost:11434/api/chat
 ```
 解析结果: {'bbox': [0, 4516287], 'captcha_type': 'nine_grid'}
 ------------------------------------------------------------
+[2026-06-09 08:22:44] [327bd469_0007_RW9c.png] [尝试1] 失败-异常
+异常类型: ReadTimeout
+异常信息: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=60)
+------------------------------------------------------------
+[2026-06-09 08:23:47] [327bd469_0007_RW9c.png] [尝试2] 失败-异常
+异常类型: ReadTimeout
+异常信息: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=60)
+------------------------------------------------------------
+[2026-06-09 08:27:00] [9445dc99_0007_RW9c.png] [尝试1] 成功 -> ocr
+原始响应:
+```json
+[
+    {
+        "bbox": [276, 143, 508, 693],
+        "captcha_type": "ocr"
+    }
+]
+```
+解析结果: {'bbox': [276, 143, 508, 693], 'captcha_type': 'ocr'}
+------------------------------------------------------------
+[2026-06-09 08:27:28] [8226e21f_0071.png] [尝试1] 成功 -> slider
+原始响应:
+```json
+{
+    "bbox": [495, 203, 678, 368],
+    "captcha_type": "slider"
+}
+```
+解析结果: {'bbox': [495, 203, 678, 368], 'captcha_type': 'slider'}
+------------------------------------------------------------
+[2026-06-09 08:28:40] [9e72ea6a_math_070.jpg] [尝试1] 失败-异常
+异常类型: ReadTimeout
+异常信息: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=60)
+------------------------------------------------------------
+[2026-06-09 08:29:42] [9e72ea6a_math_070.jpg] [尝试2] 失败-异常
+异常类型: ReadTimeout
+异常信息: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=60)
+------------------------------------------------------------
+[2026-06-09 08:38:07] [b8221206_nine_grid_real_004.jpg] [尝试1] 成功 -> nine_grid
+原始响应:
+```json
+[
+    {"bbox": [19, 87, 255, 466], "captcha_type": "nine_grid"}
+]
+```
+解析结果: {'bbox': [19, 87, 255, 466], 'captcha_type': 'nine_grid'}
+------------------------------------------------------------
