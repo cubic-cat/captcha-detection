@@ -64,13 +64,9 @@ io.TextIOWrapper = _orig_TextIOWrapper
 # 全局共享一个分类器实例（内部仅缓存配置，开销可忽略）
 _MULTIMODAL = CaptchaRecognizer()
 
-# 上传图片存储目录
-UPLOAD_DIR = os.path.join(_BASE_DIR, "uploads")
-os.makedirs(UPLOAD_DIR, exist_ok=True)
-
-# 每个会话使用独立子目录，便于切换
-SESSION_DIR = os.path.join(UPLOAD_DIR, "session")
-os.makedirs(SESSION_DIR, exist_ok=True)
+# 图片统一存储在项目根目录 images/ 下
+IMAGES_DIR = os.path.join(_PROJECT_ROOT, "images")
+os.makedirs(IMAGES_DIR, exist_ok=True)
 
 app = Flask(__name__, static_folder=os.path.join(_BASE_DIR, "static"), static_url_path="")
 
@@ -84,22 +80,15 @@ def index():
 
 
 # ---------------------------------------------------------------------------
-# 接口：清空并批量上传图片
+# 接口：批量上传图片到 images/ 目录
 # ---------------------------------------------------------------------------
 @app.route("/api/upload", methods=["POST"])
 def upload():
     """
     批量上传图片。
     前端用 multipart/form-data，字段名 files，支持多文件。
-    每次上传会清空已有会话目录。
+    文件直接保存到项目根目录 images/ 下，不再单独存前端会话目录。
     """
-    # 清空旧会话
-    for name in os.listdir(SESSION_DIR):
-        try:
-            os.remove(os.path.join(SESSION_DIR, name))
-        except OSError:
-            pass
-
     files = request.files.getlist("files")
     saved = []
     for f in files:
@@ -107,11 +96,10 @@ def upload():
             continue
         # 仅保留基础名，去掉路径分隔符
         base = os.path.basename(f.filename.replace("\\", "/"))
-        # 为避免重名，加 uuid 前缀
-        safe_name = f"{uuid.uuid4().hex[:8]}_{base}"
-        save_path = os.path.join(SESSION_DIR, safe_name)
+        # 图片统一以原文件名保存，同名则覆盖
+        save_path = os.path.join(IMAGES_DIR, base)
         f.save(save_path)
-        saved.append({"id": safe_name, "name": base})
+        saved.append({"id": base, "name": base})
 
     # 按文件名排序，保证翻页顺序稳定
     saved.sort(key=lambda x: x["name"])
@@ -119,16 +107,31 @@ def upload():
 
 
 # ---------------------------------------------------------------------------
-# 接口：返回上传的原图
+# 接口：返回 images/ 目录下的原图
 # ---------------------------------------------------------------------------
 @app.route("/api/image/<image_id>")
 def get_image(image_id):
-    """返回会话目录下的原始图片。"""
+    """返回 images/ 目录下的原始图片。"""
     safe = os.path.basename(image_id)
-    path = os.path.join(SESSION_DIR, safe)
+    path = os.path.join(IMAGES_DIR, safe)
     if not os.path.exists(path):
         return jsonify({"success": False, "message": "image not found"}), 404
     return send_file(path)
+
+
+# ---------------------------------------------------------------------------
+# 接口：获取 images/ 目录下所有图片列表
+# ---------------------------------------------------------------------------
+@app.route("/api/images")
+def list_images():
+    """返回 images/ 目录下所有图片文件列表，按文件名排序。"""
+    supported_exts = (".png", ".jpg", ".jpeg", ".bmp", ".gif", ".webp")
+    images = []
+    if os.path.isdir(IMAGES_DIR):
+        for name in sorted(os.listdir(IMAGES_DIR)):
+            if name.lower().endswith(supported_exts):
+                images.append({"id": name, "name": name})
+    return jsonify({"success": True, "images": images, "count": len(images)})
 
 
 # ---------------------------------------------------------------------------
@@ -182,8 +185,9 @@ def _detect_type_by_multimodal(image_path: str, max_retries: int = 3):
     复用 recognizer.CaptchaRecognizer.analyze_by_multimodal()，
     最多重试 max_retries 次，全部失败则返回 fallback 类型。
 
-    返回 (captcha_type, bbox, source)
+    返回 (captcha_type, bbox, nine_grid_target, source)
         - source = "multimodal" / "fallback"
+        - nine_grid_target: 多模态模型识别到的九宫格目标类型（如猫、狗、鸟等）
     """
     for attempt in range(1, max_retries + 1):
         result = _MULTIMODAL.analyze_by_multimodal(image_path, attempt=attempt)
@@ -191,9 +195,10 @@ def _detect_type_by_multimodal(image_path: str, max_retries: int = 3):
             return (
                 result.get("captcha_type"),
                 result.get("bbox"),
+                result.get("nine_grid_target"),
                 "multimodal",
             )
-    return _fallback_detect_type(image_path), None, "fallback"
+    return _fallback_detect_type(image_path), None, None, "fallback"
 
 
 def _run_recognize(image_path, captcha_type, target_class=None, expected_count=None):
@@ -245,15 +250,17 @@ def recognize():
         return jsonify({"success": False, "message": "缺少 image_id"}), 400
 
     safe = os.path.basename(image_id)
-    image_path = os.path.join(SESSION_DIR, safe)
+    image_path = os.path.join(IMAGES_DIR, safe)
     if not os.path.exists(image_path):
         return jsonify({"success": False, "message": "图片不存在"}), 404
 
     # 1. 自动判定类型（通过多模态 AI）
-    captcha_type, bbox, source = _detect_type_by_multimodal(image_path)
-    target_class = data.get("target_class") or None
+    captcha_type, bbox, nine_grid_target, source = _detect_type_by_multimodal(image_path)
+    
+    # 2. 确定目标类型：优先使用用户传入的 target_class，否则使用多模态识别的 nine_grid_target
+    target_class = data.get("target_class") or nine_grid_target
 
-    # 2. 调用唯一的识别逻辑
+    # 3. 调用唯一的识别逻辑
     result = _run_recognize(
         image_path,
         captcha_type,
@@ -261,7 +268,7 @@ def recognize():
         expected_count=None,
     )
 
-    # 3. 提取类别候选：直接从本次返回结果中的 cell_predictions 获取
+    # 4. 提取类别候选：直接从本次返回结果中的 cell_predictions 获取
     detected_classes = []
     if captcha_type == "nine_grid" and result:
         classes_set = set()
@@ -272,7 +279,7 @@ def recognize():
                     classes_set.add(cls_name)
         detected_classes = sorted(list(classes_set))
 
-    # 4. 根据置信度 > 90% 过滤出高亮格子作为最终选择结果
+    # 5. 根据置信度 > 90% 过滤出高亮格子作为最终选择结果
     highlight_cells = []
     if captcha_type == "nine_grid" and target_class:
         for cell in result.get("cell_predictions", []):
@@ -294,6 +301,7 @@ def recognize():
         "type": captcha_type,
         "type_source": source,
         "bbox": bbox,
+        "nine_grid_target": nine_grid_target,  # 新增：多模态识别的九宫格目标类型
         "detected_classes": detected_classes,
         "result": result,
     })

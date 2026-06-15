@@ -19,7 +19,31 @@ window.addEventListener("DOMContentLoaded", () => {
     $("nextBtn").addEventListener("click", () => goTo(state.currentIndex + 1));
     $("recognizeBtn").addEventListener("click", () => runRecognize(false));
     $("reRecognizeBtn").addEventListener("click", () => runRecognize(true));
+
+    // 页面加载时自动获取 images/ 目录下已有图片
+    loadImages();
 });
+
+// ---------------------------- 自动加载图片列表 ----------------------------
+async function loadImages() {
+    try {
+        const resp = await fetch("/api/images");
+        const data = await resp.json();
+        if (!data.success) throw new Error(data.message || "加载图片列表失败");
+
+        state.images = data.images;
+        if (state.currentIndex >= state.images.length) {
+            state.currentIndex = 0;
+        }
+        $("uploadStatus").textContent =
+            state.images.length > 0
+                ? `已加载 ${state.images.length} 张图片`
+                : "images 目录下暂无图片";
+        renderCurrent();
+    } catch (e) {
+        $("uploadStatus").textContent = "加载图片列表失败：" + e.message;
+    }
+}
 
 // ---------------------------- 上传 ----------------------------
 async function handleUpload(ev) {
@@ -34,10 +58,18 @@ async function handleUpload(ev) {
         const resp = await fetch("/api/upload", { method: "POST", body: fd });
         const data = await resp.json();
         if (!data.success) throw new Error(data.message || "上传失败");
-        state.images = data.images;
-        state.currentIndex = 0;
+        // 上传成功后重新加载 images/ 目录列表
+        await loadImages();
         $("uploadStatus").textContent = `已上传 ${data.count} 张图片`;
-        renderCurrent();
+        // 自动定位到新上传的第一张图片
+        const uploadedNames = files.map((f) => f.name).sort();
+        if (uploadedNames.length > 0) {
+            const idx = state.images.findIndex((img) => img.name === uploadedNames[0]);
+            if (idx >= 0) {
+                state.currentIndex = idx;
+                renderCurrent();
+            }
+        }
     } catch (e) {
         $("uploadStatus").textContent = "上传失败：" + e.message;
     } finally {
@@ -98,7 +130,7 @@ async function runRecognize(isReRecognize = false) {
         const highlight = [];
         const cells = state.lastResult.cell_predictions || [];
         cells.forEach((cell) => {
-            const probs = cell.get_probs ?? cell.probs || {};
+            const probs = cell.probs || {};
             let tgt_prob = 0.0;
             for (let k in probs) {
                 if (k.toLowerCase() === selectedClass.toLowerCase()) {
@@ -107,7 +139,7 @@ async function runRecognize(isReRecognize = false) {
                 }
             }
             if (tgt_prob >= 0.9) {
-                highlight.append ? highlight.append({ cell_id: cell.cell_id, prob: tgt_prob }) : highlight.push({ cell_id: cell.cell_id, prob: tgt_prob });
+                highlight.push({ cell_id: cell.cell_id, prob: tgt_prob });
             }
         });
         
@@ -206,9 +238,9 @@ function renderResult(type, result) {
     };
 
     if (type === "ocr") {
-        addLine("识别文字", result.text ?? "N/A");
+        addLine("识别文字", result.text || "N/A");
     } else if (type === "math") {
-        addLine("计算结果", result.answer ?? "N/A");
+        addLine("计算结果", result.answer || "N/A");
     } else if (type === "nine_grid") {
         const tgt = $("targetClass").value;
         addLine("目标类别", tgt || "(未选择)");
@@ -259,6 +291,16 @@ function drawOverlay() {
     ctx.drawImage(img, 0, 0);
 
     if (!state.lastResult) return;
+
+    // 绘制多模态识别的边界框（只画框线，不填充）
+    if (state.lastBbox && state.lastBbox.length === 4) {
+        const [x1, y1, x2, y2] = state.lastBbox;
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "rgba(255, 165, 0, 0.9)";  // 橙色
+        ctx.setLineDash([8, 4]);  // 虚线样式
+        ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+        ctx.setLineDash([]);  // 重置为实线
+    }
 
     const r = state.lastResult;
     const type = state.lastType;

@@ -92,12 +92,15 @@ class CaptchaRecognizer:
         # 日志文件路径
         log_path = os.path.join(TEMP_DIR, "multimodal_debug.log")
         
+        # 先初始化图片尺寸变量
+        img_width, img_height = 0, 0
+        
         def _log(status: str, detail: str = ""):
             """追加写入调试日志"""
             timestamp = time.strftime("%Y-%m-%d %H:%M:%S")
             basename = os.path.basename(image_path)
             with open(log_path, "a", encoding="utf-8") as f:
-                f.write(f"[{timestamp}] [{basename}] [尝试{attempt}] {status}\n")
+                f.write(f"[{timestamp}] [{basename}] [尝试{attempt}] [尺寸{img_width}×{img_height}] {status}\n")
                 if detail:
                     f.write(f"{detail}\n")
                 f.write("-" * 60 + "\n")
@@ -111,21 +114,37 @@ class CaptchaRecognizer:
         print(f"   API: {api_url}")
         
         try:
+            # 获取图片尺寸（移到前面，确保日志中能记录正确尺寸）
+            try:
+                from PIL import Image
+                with Image.open(image_path) as img:
+                    img_width, img_height = img.size
+                    print(f"   图片尺寸: {img_width} × {img_height}")
+            except Exception as e:
+                print(f"   获取图片尺寸失败: {e}")
+            
             # 读取图片并编码为 base64（不带前缀）
             with open(image_path, "rb") as f:
                 image_base64 = base64.b64encode(f.read()).decode("utf-8")
             
             # 构建提示词
             prompt_text = (
-                "你需要完成两项任务：1. 输出验证码在图片中的边界框坐标；2. 判断验证码类别。\n"
+                "你需要完成三项任务：1.判断验证码类别；2. 输出验证码在图片中的边界框坐标；3. 如果是九宫格验证码，识别需要点击的目标类型。 \n"
                 "仅返回标准 JSON，禁止输出任何额外解释、文字说明。\n"
+                "## 验证码识别"
                 "验证码类型仅支持以下四类：\n"
-                "math：算术验证码，包含数字与运算符号\n"
-                "nine_grid：3×3 九宫格点选验证码\n"
+                "math：算术验证码，包含数字与运算符号，其中数字有阿拉伯数字（如1）与中文数字（如“一”）2类，所以若图片中有计算符号，则可认为是math\n"
+                "nine_grid：3×3 九宫格点选验证码，包含9个格子，每个格子中有不同的图案\n"
                 "slider：滑动拼图验证码，存在缺口与滑块\n"
                 "ocr：常规字母 / 数字文字验证码\n"
-                "JSON 输出规范：\n"
-                '{"bbox": [x1, y1, x2, y2], "captcha_type": "对应类型标识"}'
+                "## 九宫格目标识别"
+                "如果验证码类型是 nine_grid（九宫格），请识别需要点击的目标图案类型（如猫、狗、鸟、汽车、飞机、鱼、花朵等常见物体）。\n"
+                "如果不是 nine_grid 类型，nine_grid_target 字段设为 null。\n"
+                "## 坐标输出"
+                f"请使用如下标准坐标：以图片左上角为原点，x轴向右，y轴向下；用像素的绝对坐标表示；满足约束：0 ≤ x1 < x2 ≤ {img_width}，0 ≤ y1 < y2 ≤ {img_height}。\n"
+                "坐标选定只需框出验证码区域，无需包含其他元素（如文字、图标等）。\n"
+                "## JSON 输出规范：\n"
+                '{"bbox": [x1, y1, x2, y2], "captcha_type": "对应类型标识", "nine_grid_target": "目标类型或null"}'
             )
             
             # Ollama API 格式
@@ -160,6 +179,13 @@ class CaptchaRecognizer:
                     parsed = json.loads(json_match.group())
                     captcha_type = parsed.get("captcha_type", "").strip().lower()
                     bbox = parsed.get("bbox", [])
+                    nine_grid_target = parsed.get("nine_grid_target")
+                    
+                    # 处理 nine_grid_target，确保不是字符串 "null" 或空字符串
+                    if nine_grid_target == "null" or nine_grid_target == "" or nine_grid_target is None:
+                        nine_grid_target = None
+                    else:
+                        nine_grid_target = str(nine_grid_target).strip()
                     
                     # 验证类型
                     if captcha_type not in CAPTCHA_TYPES:
@@ -173,8 +199,10 @@ class CaptchaRecognizer:
                         print(f"✅ 多模态AI识别结果: {CAPTCHA_TYPES[captcha_type]['name']}")
                         if bbox and len(bbox) == 4:
                             print(f"   边界框: [{bbox[0]}, {bbox[1]}, {bbox[2]}, {bbox[3]}]")
+                        if nine_grid_target:
+                            print(f"   九宫格目标: {nine_grid_target}")
                         _log(f"成功 -> {captcha_type}", f"原始响应:\n{content}\n解析结果: {parsed}")
-                        return {"captcha_type": captcha_type, "bbox": bbox}
+                        return {"captcha_type": captcha_type, "bbox": bbox, "nine_grid_target": nine_grid_target}
                     else:
                         print(f"⚠️  多模态AI返回未知类型: {captcha_type}")
                         _log("失败-未知类型", f"原始响应:\n{content}\n提取类型: {captcha_type}")
@@ -186,7 +214,7 @@ class CaptchaRecognizer:
                         if type_key in captcha_type:
                             print(f"✅ 多模态AI识别结果: {CAPTCHA_TYPES[type_key]['name']}")
                             _log(f"成功(关键词匹配) -> {type_key}", f"原始响应:\n{content}")
-                            return {"captcha_type": type_key, "bbox": None}
+                            return {"captcha_type": type_key, "bbox": None, "nine_grid_target": None}
                     print(f"⚠️  多模态AI返回无法解析的内容: {content[:100]}")
                     _log("失败-无法解析", f"原始响应(完整):\n{content}")
                     return None
